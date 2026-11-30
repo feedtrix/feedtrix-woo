@@ -54,6 +54,7 @@ final class FeedTrix_Plugin {
 			( new FeedTrix_Attribution( $this->settings, $client ) )->register();
 			( new FeedTrix_Json_Ld( $this->settings, $client ) )->register();
 			( new FeedTrix_WebMcp( $this->settings ) )->register(); // works without a FeedTrix account
+			( new FeedTrix_Commerce() )->register();
 			FeedTrix_Llms_Local::register();
 		} else {
 			add_action( 'admin_notices', array( $this, 'notice_woocommerce_missing' ) );

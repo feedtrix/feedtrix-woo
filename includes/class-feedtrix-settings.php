@@ -461,6 +461,29 @@ final class FeedTrix_Settings {
 			</div>
 		</section>
 		<?php
+		$this->render_commerce();
+	}
+
+	/** AI shopping: product feed URLs for Google Merchant Center and ChatGPT. */
+	private function render_commerce(): void {
+		if ( '' === $this->shop_id() ) {
+			return;
+		}
+		$base = $this->endpoint() . '/shops/' . rawurlencode( $this->shop_id() ) . '/feeds/';
+		?>
+		<section class="feedtrix-card">
+			<h2><?php esc_html_e( 'AI shopping: ChatGPT and Google', 'feedtrix' ); ?></h2>
+			<p class="description"><?php esc_html_e( 'Product feeds for ChatGPT shopping results and Google Merchant Center (free listings, AI Mode). FeedTrix updates them on every price and stock change. Customers buy in your store.', 'feedtrix' ); ?></p>
+			<dl class="feedtrix-facts">
+				<dt><?php esc_html_e( 'Google Merchant Center (XML):', 'feedtrix' ); ?></dt><dd><code><?php echo esc_html( $base . 'google.xml' ); ?></code></dd>
+				<dt><?php esc_html_e( 'ChatGPT (JSONL):', 'feedtrix' ); ?></dt><dd><code><?php echo esc_html( $base . 'acp.jsonl' ); ?></code></dd>
+			</dl>
+			<p class="description"><?php esc_html_e( 'Brand and EAN of your products increase the chance of being shown.', 'feedtrix' ); ?></p>
+			<?php if ( '' !== $this->panel_url() ) : ?>
+				<div class="feedtrix-actions"><a class="button" href="<?php echo esc_url( untrailingslashit( $this->panel_url() ) . '/ai-shopping' ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Check catalog readiness', 'feedtrix' ); ?></a></div>
+			<?php endif; ?>
+		</section>
+		<?php
 	}
 
 	/** @return array<string, array{title: string, description: string, icon: string}> plugin features (settings and overview tiles) */

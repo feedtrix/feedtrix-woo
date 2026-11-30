@@ -35,7 +35,7 @@ jobs:
       - name: Build feedtrix.zip
         run: |
           mkdir -p build/feedtrix
-          rsync -a --exclude='.git*' --exclude='.github' --exclude='build' --exclude='feedtrix-config.php' ./ build/feedtrix/
+          rsync -a --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='build' --exclude='feedtrix-config.php' ./ build/feedtrix/
           (cd build && zip -qr ../feedtrix.zip feedtrix)
           unzip -l feedtrix.zip | tail -1
           # WordPress.org package: translations come from translate.wordpress.org, only the .pot stays
