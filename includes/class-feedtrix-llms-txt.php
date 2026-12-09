@@ -12,6 +12,9 @@ defined( 'ABSPATH' ) || exit;
  * (not when the FeedTrix subscription is inactive: HTTP 402 removes it and the plugin answers 404).
  *
  * GET {endpoint}/shops/{store_key}/llms.txt, …/llms-full.txt (table of contents), …/llms-full/{n}.txt (100 products each)
+ * and …/ard.json, …/ucp and …/agents.md, served as /.well-known/ard.json (Agentic Resource Discovery), /.well-known/ucp
+ * (Universal Commerce Protocol profile: catalog over MCP; served directly, the spec forbids redirects) and /agents.md
+ * (instructions for AI shopping agents).
  */
 final class FeedTrix_Llms_Txt {
 
@@ -39,6 +42,9 @@ final class FeedTrix_Llms_Txt {
 		add_rewrite_rule( '^llms\.txt$', 'index.php?' . self::QUERY_VAR . '=1', 'top' );
 		add_rewrite_rule( '^llms-full\.txt$', 'index.php?' . self::QUERY_VAR . '=full', 'top' );
 		add_rewrite_rule( '^llms-full/([1-9][0-9]{0,3})\.txt$', 'index.php?' . self::QUERY_VAR . '=full-$matches[1]', 'top' );
+		add_rewrite_rule( '^\.well-known/ard\.json$', 'index.php?' . self::QUERY_VAR . '=ard', 'top' );
+		add_rewrite_rule( '^\.well-known/ucp$', 'index.php?' . self::QUERY_VAR . '=ucp', 'top' );
+		add_rewrite_rule( '^agents\.md$', 'index.php?' . self::QUERY_VAR . '=agents', 'top' );
 	}
 
 	/**
@@ -51,6 +57,15 @@ final class FeedTrix_Llms_Txt {
 		if ( 'full' === $file ) {
 			return 'llms-full.txt';
 		}
+		if ( 'ard' === $file ) {
+			return 'ard.json';
+		}
+		if ( 'ucp' === $file ) {
+			return 'ucp';
+		}
+		if ( 'agents' === $file ) {
+			return 'agents.md';
+		}
 		if ( 1 === preg_match( '/^full-([1-9][0-9]{0,3})$/', $file, $m ) ) {
 			return 'llms-full/' . $m[1] . '.txt';
 		}
@@ -61,6 +76,9 @@ final class FeedTrix_Llms_Txt {
 	public static function purge_local(): void {
 		delete_transient( self::TRANSIENT );
 		delete_transient( self::TRANSIENT . '_full' );
+		delete_transient( self::TRANSIENT . '_ard' );
+		delete_transient( self::TRANSIENT . '_ucp' );
+		delete_transient( self::TRANSIENT . '_agents' );
 		for ( $page = 1, $max = (int) get_option( self::PAGES_OPT, 0 ); $page <= $max; ++$page ) {
 			delete_transient( self::TRANSIENT . '_full-' . $page );
 		}
@@ -136,10 +154,17 @@ final class FeedTrix_Llms_Txt {
 		}
 
 		status_header( 200 );
-		header( 'Content-Type: text/plain; charset=utf-8' );
+		if ( 'ard' === $file || 'ucp' === $file ) {
+			header( 'Content-Type: application/json; charset=utf-8' );
+			header( 'Access-Control-Allow-Origin: *' );
+		} elseif ( 'agents' === $file ) {
+			header( 'Content-Type: text/markdown; charset=utf-8' );
+		} else {
+			header( 'Content-Type: text/plain; charset=utf-8' );
+		}
 		header( 'Cache-Control: public, max-age=300' );
 		header( 'X-Robots-Tag: noindex' );
-		echo $content; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- plain text
+		echo $content; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- plain text / JSON from FeedTrix
 		exit;
 	}
 

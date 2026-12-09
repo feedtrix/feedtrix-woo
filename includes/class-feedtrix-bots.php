@@ -19,6 +19,8 @@ final class FeedTrix_Bots {
 		'CCBot'              => 'CCBot',
 		'Bytespider'         => 'Bytespider',
 		'meta-externalagent' => 'Meta-ExternalAgent',
+		'meta-externalfetcher' => 'Meta-ExternalFetcher',
+		'meta-webindexer' => 'meta-webindexer',
 	);
 
 	public static function detect( string $user_agent ): ?string {

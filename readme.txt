@@ -4,15 +4,15 @@ Tags: llms.txt, ai, chatgpt, woocommerce, webmcp
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Get your WooCommerce store found in ChatGPT and AI search: free AI audit, llms.txt, WebMCP, product feeds for ChatGPT and Google, sales from AI.
+Get your WooCommerce store found in ChatGPT and AI search: free AI audit, llms.txt, WebMCP, feeds for ChatGPT, Google and Meta, sales from AI.
 
 == Description ==
 
-Make your WooCommerce store visible in ChatGPT, Google AI Overviews, Perplexity, Claude, Gemini and Copilot. FeedTrix is an AI search optimization (AEO / GEO) plugin: it runs a free AI readiness audit, serves llms.txt, adds AI-ready product structured data and WebMCP tools for AI shopping agents, and shows which sales came from AI.
+Make your WooCommerce store visible in ChatGPT, Google AI Overviews, Perplexity, Claude, Gemini, Copilot and Meta AI. FeedTrix is an AI search optimization (AEO / GEO) plugin: it runs a free AI readiness audit, serves llms.txt, adds AI-ready product structured data and WebMCP tools for AI shopping agents, and shows which sales came from AI.
 
 More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants understand it, recommend your products and send buyers to your store.
 
@@ -26,12 +26,12 @@ More and more customers ask AI assistants what to buy. FeedTrix prepares your ca
 * **AI-ready structured data (JSON-LD)** on product pages: a description for AI assistants, attributes and questions with answers. It extends the Product data of WooCommerce, Yoast SEO or Rank Math instead of duplicating it. Price and availability always come from your store.
 * **Questions and answers tab** on product pages (optional, off by default).
 * **Instant updates**: price and stock changes are sent to FeedTrix right away (HMAC-signed webhooks), so AI assistants never see outdated prices.
-* **AI bot statistics** (with an account): visits from GPTBot, PerplexityBot, ClaudeBot and other AI crawlers in a WordPress dashboard widget and in the FeedTrix dashboard, with no personal data.
+* **AI bot statistics** (with an account): visits from GPTBot, PerplexityBot, ClaudeBot, Meta AI and other AI crawlers in a WordPress dashboard widget and in the FeedTrix dashboard, with no personal data.
 * **Site Health checks** (no account needed): Tools → Site Health warns when robots.txt blocks ChatGPT, Perplexity, Claude or Gemini bots, and checks llms.txt and WebMCP.
-* **Sales from AI**: paid orders from customers who came from ChatGPT, Perplexity, Claude, Gemini or Copilot in the last 30 days, in one report in the FeedTrix dashboard.
+* **Sales from AI**: paid orders from customers who came from ChatGPT, Perplexity, Claude, Gemini, Copilot or Meta AI in the last 30 days, in one report in the FeedTrix dashboard.
 * **IndexNow**: the verification file (/{key}.txt) for fast indexing of changes in Bing and ChatGPT Search.
 * **WebMCP tools for AI agents in the browser** (no account needed): AI agents built into the browser (such as Gemini in Chrome) can browse categories, search and compare products, read product details, check shipping and add to the cart through 11 store tools instead of clicking around the page. The tools run in the customer's own session through the WooCommerce Store API, no data is sent to FeedTrix, and the customer always confirms payment. Browsers without WebMCP ignore them.
-* **Product feeds for ChatGPT and Google** (with an account): ready-made feed URLs for Google Merchant Center (XML) and ChatGPT shopping (OpenAI product feed, JSONL), updated with every price and stock change. Brand, GTIN/EAN and MPN are included, and the FeedTrix dashboard shows which products are missing a brand, EAN or image. Shoppers find your products in AI and buy in your store.
+* **Product feeds for ChatGPT, Google and Meta** (with an account): ready-made feed URLs for Google Merchant Center (XML), ChatGPT shopping (OpenAI product feed, JSONL) and the Meta catalog (XML) used by the Meta AI shopping assistant (Muse) and by shops and ads on Facebook and Instagram, updated with every price and stock change. Brand, GTIN/EAN and MPN are included, and the FeedTrix dashboard shows which products are missing a brand, EAN or image. Shoppers find your products in AI and buy in your store.
 * **MCP server for AI agents**: FeedTrix gives your store its own Model Context Protocol server. AI assistants and shopping agents (Claude, ChatGPT and others) can search your catalog, compare products and check live prices and stock. Its address is listed in /llms.txt; sales from it are counted in "Sales from AI".
 
 Available in English, Polish, German, Spanish, French and Italian.
@@ -99,7 +99,7 @@ None. For "Sales from AI" the plugin sends only the order number, totals, curren
 6. MCP server: an AI assistant searches the catalog and checks live prices and stock.
 7. Site Health: a warning when robots.txt blocks AI bots.
 8. Dashboard widget: AI bot visits in the last 7 days (with a FeedTrix account).
-9. AI shopping: product feeds for Google Merchant Center and ChatGPT, with a catalog readiness check.
+9. AI shopping: product feeds for Google Merchant Center, ChatGPT and the Meta catalog, with a catalog readiness check.
 
 == Privacy ==
 
@@ -121,6 +121,19 @@ FeedTrix terms of service: https://feedtrix.com/terms
 FeedTrix privacy policy: https://feedtrix.com/privacy
 
 == Changelog ==
+
+= 1.6.0 =
+* Meta catalog feed (XML) for Facebook, Instagram and the Meta AI shopping assistant (Muse), shown with the other feed URLs on the FeedTrix page.
+* Sales from AI: visits from Meta AI (meta.ai) are recognized.
+* AI bot statistics: Meta-ExternalFetcher and meta-webindexer (Meta AI) are counted.
+
+= 1.5.0 =
+* New FeedTrix page (like the Shoper app): Overview with plan, products in AI and the plan limit, AI bots and agents, AI shopping readiness, orders from AI, catalog gaps and feed URLs with a copy button; Settings with feature switches.
+
+= 1.4.0 =
+* /.well-known/ard.json (Agentic Resource Discovery): AI agents and Google Lighthouse find the store's MCP server and /llms.txt files.
+* /agents.md: instructions for AI shopping agents (how to search, check live prices and send the buyer to checkout).
+* /.well-known/ucp: Universal Commerce Protocol profile, so agents can search and look up the catalog over UCP.
 
 = 1.3.0 =
 * AI shopping: the FeedTrix page shows the product feed URLs for Google Merchant Center (XML) and ChatGPT (JSONL), with a link to the catalog readiness check.

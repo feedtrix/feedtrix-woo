@@ -19,7 +19,7 @@ final class FeedTrix_Attribution {
 	private const SENT  = '_feedtrix_ai_reported';
 	private const WINDOW = 30 * DAY_IN_SECONDS;
 
-	private const DOMAINS = array( 'chatgpt.com', 'openai.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'copilot.microsoft.com' );
+	private const DOMAINS = array( 'chatgpt.com', 'openai.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'copilot.microsoft.com', 'meta.ai' );
 	private const MEDIA   = array( 'llms_txt', 'llms_full', 'json_ld', 'mcp', 'webmcp', 'organic_ai_referral' );
 
 	/** @var int[] orders to report after the response is sent to the client */

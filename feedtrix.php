@@ -3,7 +3,7 @@
  * Plugin Name:       FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce
  * Plugin URI:        https://feedtrix.com
  * Description:       Gets your WooCommerce store found in ChatGPT and AI search: free AI readiness audit, dynamic /llms.txt, AI-ready JSON-LD, WebMCP tools for AI agents, AI bot statistics, sales from AI and IndexNow.
- * Version:           1.3.0
+ * Version:           1.6.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            FeedTrix
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FEEDTRIX_VERSION', '1.3.0' );
+define( 'FEEDTRIX_VERSION', '1.6.0' );
 define( 'FEEDTRIX_FILE', __FILE__ );
 define( 'FEEDTRIX_DIR', plugin_dir_path( __FILE__ ) );
 
