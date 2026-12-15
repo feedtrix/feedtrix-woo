@@ -2,9 +2,9 @@
 Contributors: feedtrix
 Tags: llms.txt, ai, chatgpt, woocommerce, webmcp
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.6.0
+Stable tag: 1.7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,6 +121,12 @@ FeedTrix terms of service: https://feedtrix.com/terms
 FeedTrix privacy policy: https://feedtrix.com/privacy
 
 == Changelog ==
+
+= 1.7.0 =
+* New: "AI-ready store" badge in the store footer with a link to the public AI readiness report (off by default, switch in Settings).
+* Settings: separate switches for the product feeds (Google Merchant Center with UCP checkout, ChatGPT, Meta). FeedTrix serves the feeds, so the switches are saved in FeedTrix; a feed that is off returns 404 and the Google switch also turns off the store UCP profile.
+* The FeedTrix page shows catalog gaps in your WordPress language.
+* Declared compatibility with the cart and checkout blocks.
 
 = 1.6.0 =
 * Meta catalog feed (XML) for Facebook, Instagram and the Meta AI shopping assistant (Muse), shown with the other feed URLs on the FeedTrix page.

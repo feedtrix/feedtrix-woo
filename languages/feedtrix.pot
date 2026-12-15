@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce 1.5.0\n"
+"Project-Id-Version: FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce 1.7.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: FeedTrix\n"
 "Language-Team: FeedTrix\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-09T11:12:03+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:41:46+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: feedtrix\n"
@@ -89,6 +89,10 @@ msgstr ""
 msgid "Audit from %s"
 msgstr ""
 
+#: includes/class-feedtrix-badge.php:34
+msgid "AI-ready store"
+msgstr ""
+
 #: includes/class-feedtrix-bot-stats.php:63
 msgid "FeedTrix: AI bots in your store"
 msgstr ""
@@ -107,7 +111,11 @@ msgstr ""
 msgid "No AI bot visits yet. They usually appear within a few days after /llms.txt is available."
 msgstr ""
 
-#: includes/class-feedtrix-bot-stats.php:93
+#: includes/class-feedtrix-bot-stats.php:91
+msgid "Traffic from AI assistants usually starts after a few weeks: AI bots visit the store first, and only later do assistants start recommending products and sending customers."
+msgstr ""
+
+#: includes/class-feedtrix-bot-stats.php:94
 msgid "Pages read by AI and sales from AI in the FeedTrix panel"
 msgstr ""
 
@@ -149,11 +157,11 @@ msgid "connect your store so that ChatGPT, Perplexity and Claude can learn about
 msgstr ""
 
 #: includes/class-feedtrix-onboarding.php:151
-#: includes/class-feedtrix-settings.php:622
+#: includes/class-feedtrix-settings.php:689
 msgid "Connect store"
 msgstr ""
 
-#: includes/class-feedtrix-plugin.php:120
+#: includes/class-feedtrix-plugin.php:121
 msgid "FeedTrix: WooCommerce is not active. Product sync is disabled."
 msgstr ""
 
@@ -189,489 +197,534 @@ msgstr ""
 msgid "I already did"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:247
-#: includes/class-feedtrix-settings.php:368
+#: includes/class-feedtrix-settings.php:252
+#: includes/class-feedtrix-settings.php:430
 msgid "AI search optimization (AEO) for your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:253
-#: includes/class-feedtrix-settings.php:373
-#: includes/class-feedtrix-settings.php:732
-#: includes/class-feedtrix-settings.php:738
+#: includes/class-feedtrix-settings.php:258
+#: includes/class-feedtrix-settings.php:435
+#: includes/class-feedtrix-settings.php:801
+#: includes/class-feedtrix-settings.php:807
 msgid "Settings"
 msgstr ""
 
+#: includes/class-feedtrix-settings.php:341
+msgid "Settings saved, but FeedTrix did not respond, so the feed switches were not changed. Try again in a moment."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:363
+msgid "Google Merchant Center feed (checkout through UCP)"
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:364
+msgid "Product feed for Google Merchant Center with the native_commerce attribute, and the store UCP profile."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:367
+msgid "ChatGPT feed (ACP)"
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:368
+msgid "Product feed for ChatGPT Business Hub. Shopping in ChatGPT is available only in the US for now."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:371
+msgid "Meta feed (Facebook, Instagram, Meta AI)"
+msgstr ""
+
 #: includes/class-feedtrix-settings.php:372
-#: includes/class-feedtrix-settings.php:731
+msgid "Product catalog feed for Meta Commerce Manager."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:434
+#: includes/class-feedtrix-settings.php:800
 msgid "Overview"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:380
-#: includes/class-feedtrix-settings.php:697
+#: includes/class-feedtrix-settings.php:442
+#: includes/class-feedtrix-settings.php:766
 msgid "There is an llms.txt file in the WordPress root directory. The web server will serve it instead of the FeedTrix version. Delete it to enable the dynamic file."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:401
+#: includes/class-feedtrix-settings.php:463
 msgid "Your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:401
+#: includes/class-feedtrix-settings.php:463
 msgid "WooCommerce products, prices and stock"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:402
+#: includes/class-feedtrix-settings.php:464
 msgid "Writes /llms.txt, structured data and AI descriptions"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:403
+#: includes/class-feedtrix-settings.php:465
 msgid "AI assistants"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:404
+#: includes/class-feedtrix-settings.php:466
 msgid "New customers"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:404
+#: includes/class-feedtrix-settings.php:466
 msgid "AI recommends your products and links to your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:408
+#: includes/class-feedtrix-settings.php:470
 msgid "Get your store recommended by ChatGPT, Perplexity and Claude"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:409
+#: includes/class-feedtrix-settings.php:471
 msgid "More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI understands it, recommends your products and sends buyers to your store."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:423
+#: includes/class-feedtrix-settings.php:485
 msgid "Visible in AI answers"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:423
+#: includes/class-feedtrix-settings.php:485
 msgid "/llms.txt and JSON-LD generated from your catalog, updated after every price or stock change."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:424
-#: includes/class-feedtrix-settings.php:454
+#: includes/class-feedtrix-settings.php:486
+#: includes/class-feedtrix-settings.php:516
 msgid "AI bot statistics"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:424
+#: includes/class-feedtrix-settings.php:486
 msgid "See which AI bots visit your store and which pages they read."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:425
+#: includes/class-feedtrix-settings.php:487
 msgid "Sales from AI"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:425
+#: includes/class-feedtrix-settings.php:487
 msgid "Orders from customers who came from AI assistants, in one report."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:430
+#: includes/class-feedtrix-settings.php:492
 msgid "Sign up in FeedTrix"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:431
+#: includes/class-feedtrix-settings.php:493
 msgid "Add your store and copy its keys"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:432
+#: includes/class-feedtrix-settings.php:494
 msgid "Paste the keys in Settings"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:435
+#: includes/class-feedtrix-settings.php:497
 msgid "Sign up"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:436
+#: includes/class-feedtrix-settings.php:498
 msgid "I already have keys"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:449
+#: includes/class-feedtrix-settings.php:511
 msgid "Serve /llms.txt"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:450
+#: includes/class-feedtrix-settings.php:512
 msgid "A file for AI bots with your catalog, served from your domain."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:455
+#: includes/class-feedtrix-settings.php:517
 msgid "Counts visits of AI bots (no personal data) and sends them to FeedTrix every hour."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:459
+#: includes/class-feedtrix-settings.php:521
 msgid "Sales from AI (order attribution)"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:460
+#: includes/class-feedtrix-settings.php:522
 msgid "Marks paid orders from customers who came from AI assistants in the last 30 days."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:464
+#: includes/class-feedtrix-settings.php:526
 msgid "FeedTrix structured data (JSON-LD) on product pages"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:465
+#: includes/class-feedtrix-settings.php:527
 msgid "Adds AI descriptions, attributes and FAQ to the product data read by AI and search engines."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:469
+#: includes/class-feedtrix-settings.php:531
 msgid "Show the questions and answers tab on product pages"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:470
+#: includes/class-feedtrix-settings.php:532
 msgid "A visible tab with questions and answers prepared by FeedTrix."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:474
+#: includes/class-feedtrix-settings.php:536
 msgid "Tools for AI agents in the browser (WebMCP)"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:475
+#: includes/class-feedtrix-settings.php:537
 msgid "AI agents in the browser can search products, check shipping and add to the cart through store tools instead of clicking. The customer always confirms payment."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:508
+#: includes/class-feedtrix-settings.php:541
+msgid "Show the \"AI-ready store\" badge in the footer"
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:542
+msgid "A small badge at the bottom of the store with a link to your public AI readiness report on FeedTrix. Customers see that the store is prepared for ChatGPT and Gemini."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:575
 msgid "Your bestseller"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:518
+#: includes/class-feedtrix-settings.php:585
 msgid "What your customer sees"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:519
+#: includes/class-feedtrix-settings.php:586
 msgid "This is how an AI assistant can recommend your store once it knows your catalog."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:521
+#: includes/class-feedtrix-settings.php:588
 msgid "Up-to-date prices and availability"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:522
+#: includes/class-feedtrix-settings.php:589
 msgid "A direct link to the product in your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:523
+#: includes/class-feedtrix-settings.php:590
 msgid "The sale is attributed to AI in your report"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:527
+#: includes/class-feedtrix-settings.php:594
 msgid "AI assistant"
 msgstr ""
 
 #. translators: %s: product name
-#: includes/class-feedtrix-settings.php:531
+#: includes/class-feedtrix-settings.php:598
 #, php-format
 msgid "I'm looking for: %s. Where is the best place to buy it?"
 msgstr ""
 
 #. translators: 1: product name, 2: store domain
-#: includes/class-feedtrix-settings.php:537
+#: includes/class-feedtrix-settings.php:604
 #, php-format
 msgid "I recommend %1$s from %2$s. It is in stock, and the product page has the full specification and current price."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:549
+#: includes/class-feedtrix-settings.php:616
 msgid "In stock"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:567
+#: includes/class-feedtrix-settings.php:634
 msgid "Features"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:592
+#: includes/class-feedtrix-settings.php:659
 msgid "Store keys"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:594
+#: includes/class-feedtrix-settings.php:661
 msgid "This plugin was downloaded from the FeedTrix panel and already contains your store keys."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:597
-#: includes/class-feedtrix-settings.php:617
+#: includes/class-feedtrix-settings.php:664
+#: includes/class-feedtrix-settings.php:684
 msgid "Store Key"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:598
-#: includes/class-feedtrix-settings.php:619
-#: includes/class-feedtrix-settings.php:924
+#: includes/class-feedtrix-settings.php:665
+#: includes/class-feedtrix-settings.php:686
+#: includes/class-feedtrix-settings.php:1006
 msgid "API key"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:601
-#: includes/class-feedtrix-settings.php:931
+#: includes/class-feedtrix-settings.php:668
+#: includes/class-feedtrix-settings.php:1013
 msgid "Disconnect your store from FeedTrix?"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:604
-#: includes/class-feedtrix-settings.php:934
+#: includes/class-feedtrix-settings.php:671
+#: includes/class-feedtrix-settings.php:1016
 msgid "Disconnect"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:608
+#: includes/class-feedtrix-settings.php:675
 msgid "Connect your store to FeedTrix"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:610
+#: includes/class-feedtrix-settings.php:677
 msgid "Add this store in the FeedTrix panel, then copy its keys from: Shops → your shop → Integration keys."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:611
+#: includes/class-feedtrix-settings.php:678
 msgid "No account yet? Sign up"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:703
+#: includes/class-feedtrix-settings.php:772
 msgid "Subscription inactive"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:705
+#: includes/class-feedtrix-settings.php:774
 msgid "Connected to FeedTrix"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:707
+#: includes/class-feedtrix-settings.php:776
 msgid "Your store in AI search engines"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:711
+#: includes/class-feedtrix-settings.php:780
 msgid "Plan"
 msgstr ""
 
 #. translators: %s: date
-#: includes/class-feedtrix-settings.php:714
+#: includes/class-feedtrix-settings.php:783
 #, php-format
 msgid "until %s"
 msgstr ""
 
 #. translators: %s: date and time
-#: includes/class-feedtrix-settings.php:720
+#: includes/class-feedtrix-settings.php:789
 #, php-format
 msgid "Synced %s"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:726
+#: includes/class-feedtrix-settings.php:795
 msgid "Open FeedTrix panel"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:738
+#: includes/class-feedtrix-settings.php:807
 msgid "The same settings are available in the FeedTrix panel."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:746
+#: includes/class-feedtrix-settings.php:815
 msgid "This is the main feature of the module. Without it Google and AI will not see the attributes or FAQ of your products."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:752
+#: includes/class-feedtrix-settings.php:821
+msgid "Product feeds"
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:822
+msgid "Feeds are served by FeedTrix. A feed that is off returns 404 at its address."
+msgstr ""
+
+#: includes/class-feedtrix-settings.php:834
 msgid "Save settings"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:757
+#: includes/class-feedtrix-settings.php:839
 msgid "Statistics from FeedTrix are not available right now. The module keeps working; try again in a moment."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:760
+#: includes/class-feedtrix-settings.php:842
 msgid "Confirm your email address using the link from FeedTrix, then choose a plan in the panel (first days free)."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:763
+#: includes/class-feedtrix-settings.php:845
 msgid "Your FeedTrix subscription is inactive: AI files and feeds are not generated. Choose a plan in the FeedTrix panel."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:779
+#: includes/class-feedtrix-settings.php:861
 msgid "Product limit exceeded"
 msgstr ""
 
 #. translators: %s: number of products
-#: includes/class-feedtrix-settings.php:782
+#: includes/class-feedtrix-settings.php:864
 #, php-format
 msgid "Your plan covers up to %s products."
 msgstr ""
 
 #. translators: %s: number of products
-#: includes/class-feedtrix-settings.php:785
+#: includes/class-feedtrix-settings.php:867
 #, php-format
 msgid "%s products do not reach AI."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:787
+#: includes/class-feedtrix-settings.php:869
 msgid "Raise the limit in the FeedTrix panel: Plan and billing."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:789
+#: includes/class-feedtrix-settings.php:871
 msgid "Raise the limit in the FeedTrix panel"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:796
+#: includes/class-feedtrix-settings.php:878
 msgid "Products in AI"
 msgstr ""
 
 #. translators: %s: product limit of the plan
-#: includes/class-feedtrix-settings.php:800
+#: includes/class-feedtrix-settings.php:882
 #, php-format
 msgid "of %s in your plan"
 msgstr ""
 
 #. translators: %s: number of products
-#: includes/class-feedtrix-settings.php:803
+#: includes/class-feedtrix-settings.php:885
 #, php-format
 msgid "%s over the limit"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:810
+#: includes/class-feedtrix-settings.php:892
 msgid "AI bots and agents · 7 days"
 msgstr ""
 
 #. translators: 1: AI agent catalog reads, 2: llms.txt fetches
-#: includes/class-feedtrix-settings.php:814
+#: includes/class-feedtrix-settings.php:896
 #, php-format
 msgid "AI agents read the catalog %1$s× · llms.txt fetched %2$s× in 30 days"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:818
+#: includes/class-feedtrix-settings.php:900
 msgid "AI shopping readiness"
 msgstr ""
 
 #. translators: 1: products in feeds, 2: all products
-#: includes/class-feedtrix-settings.php:823
+#: includes/class-feedtrix-settings.php:905
 #, php-format
 msgid "%1$s/%2$s in feeds"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:829
+#: includes/class-feedtrix-settings.php:911
 msgid "Orders from AI · month"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:833
+#: includes/class-feedtrix-settings.php:915
 msgid "Tracking off in Settings"
 msgstr ""
 
 #. translators: %s: number of URLs
-#: includes/class-feedtrix-settings.php:836
+#: includes/class-feedtrix-settings.php:918
 #, php-format
 msgid "%s changes submitted to Bing"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:843
+#: includes/class-feedtrix-settings.php:925
 msgid "Who reads your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:843
+#: includes/class-feedtrix-settings.php:925
 msgid "AI bots in the last 7 days"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:845
+#: includes/class-feedtrix-settings.php:927
 msgid "AI bots have not visited the store yet."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:855
+#: includes/class-feedtrix-settings.php:937
 msgid "What to improve in the catalog"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:855
+#: includes/class-feedtrix-settings.php:937
 msgid "Gaps that lower visibility in ChatGPT and Google"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:857
+#: includes/class-feedtrix-settings.php:939
 msgid "Products have complete data for ChatGPT and Google."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:864
+#: includes/class-feedtrix-settings.php:946
 msgid "Product list: FeedTrix panel → AI shopping."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:871
+#: includes/class-feedtrix-settings.php:953
 msgid "Integration status"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:871
+#: includes/class-feedtrix-settings.php:953
 msgid "Runs in the background, without your involvement"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:875
+#: includes/class-feedtrix-settings.php:957
 msgid "Product sync"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:875
+#: includes/class-feedtrix-settings.php:957
 msgid "Active"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:875
+#: includes/class-feedtrix-settings.php:957
 msgid "Price and stock changes in seconds."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:879
+#: includes/class-feedtrix-settings.php:961
 msgid "AI files"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:880
+#: includes/class-feedtrix-settings.php:962
+#: includes/class-feedtrix-settings.php:967
 msgid "Off in Settings"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:880
+#: includes/class-feedtrix-settings.php:962
 msgid "Served on your domain"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:885
+#: includes/class-feedtrix-settings.php:967
 msgid "AI shopping"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:885
+#: includes/class-feedtrix-settings.php:967
 msgid "Feeds ready"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:885
+#: includes/class-feedtrix-settings.php:967
 msgid "Preparing"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:885
+#: includes/class-feedtrix-settings.php:967
 msgid "ChatGPT, Google Merchant and Meta."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:892
+#: includes/class-feedtrix-settings.php:974
 msgid "Product feeds for ChatGPT, Google and Meta"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:892
+#: includes/class-feedtrix-settings.php:974
 msgid "Customers find the product in AI and buy in your store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:895
+#: includes/class-feedtrix-settings.php:977
 msgid "In Google Merchant Center choose Products → Data sources → Add product source → File from a URL, paste this address and set a daily fetch."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:896
+#: includes/class-feedtrix-settings.php:978
 msgid "In ChatGPT open Business Hub, claim and verify your business profile, then add a hosted feed with this address in the Products section."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:897
+#: includes/class-feedtrix-settings.php:979
 msgid "In Meta Commerce Manager choose Catalog → Data sources → Add products → Data feed → Scheduled feed, paste this address and set a daily fetch. The Meta AI shopping assistant (Muse) can recommend products from your Meta catalog."
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:908
+#: includes/class-feedtrix-settings.php:990
 msgid "Copied ✓"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:908
+#: includes/class-feedtrix-settings.php:990
 msgid "Copy"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:919
+#: includes/class-feedtrix-settings.php:1001
 msgid "Technical details"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:921
+#: includes/class-feedtrix-settings.php:1003
 msgid "Store"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:922
+#: includes/class-feedtrix-settings.php:1004
 msgid "FeedTrix account"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:925
+#: includes/class-feedtrix-settings.php:1007
 msgid "Module version"
 msgstr ""
 
-#: includes/class-feedtrix-settings.php:928
+#: includes/class-feedtrix-settings.php:1010
 msgid "Refresh statistics"
 msgstr ""
 

@@ -3,7 +3,7 @@
  * Plugin Name:       FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce
  * Plugin URI:        https://feedtrix.com
  * Description:       Gets your WooCommerce store found in ChatGPT and AI search: free AI readiness audit, dynamic /llms.txt, AI-ready JSON-LD, WebMCP tools for AI agents, AI bot statistics, sales from AI and IndexNow.
- * Version:           1.6.0
+ * Version:           1.7.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            FeedTrix
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FEEDTRIX_VERSION', '1.6.0' );
+define( 'FEEDTRIX_VERSION', '1.7.0' );
 define( 'FEEDTRIX_FILE', __FILE__ );
 define( 'FEEDTRIX_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -35,6 +35,7 @@ require_once FEEDTRIX_DIR . 'includes/class-feedtrix-onboarding.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-attribution.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-json-ld.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-webmcp.php';
+require_once FEEDTRIX_DIR . 'includes/class-feedtrix-badge.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-commerce.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-audit.php';
 require_once FEEDTRIX_DIR . 'includes/class-feedtrix-review.php';
@@ -50,6 +51,8 @@ add_action(
 	static function () {
 		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+			// Attribution handles both the classic checkout and the block checkout (Store API hook).
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
 		}
 	}
 );

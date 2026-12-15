@@ -19,12 +19,13 @@ final class FeedTrix_Settings {
 		'json_ld'       => 1,
 		'faq_tab'       => 0,
 		'webmcp'        => 1,
+		'ai_badge'      => 0, // link in the store footer: off until the owner turns it on
 		'product_cache_ttl' => DAY_IN_SECONDS, // set from FeedTrix (POST /wp-json/feedtrix/settings)
 		'llms_cache_ttl'    => DAY_IN_SECONDS,
 	);
 
 	/** Feature switches that can also be changed from the FeedTrix dashboard. */
-	public const TOGGLES = array( 'llms_txt', 'bot_tracking', 'attribution', 'json_ld', 'faq_tab', 'webmcp' );
+	public const TOGGLES = array( 'llms_txt', 'bot_tracking', 'attribution', 'json_ld', 'faq_tab', 'webmcp', 'ai_badge' );
 
 	private const TTL_MIN = 5 * MINUTE_IN_SECONDS;
 	private const TTL_MAX = 30 * DAY_IN_SECONDS;
@@ -186,6 +187,10 @@ final class FeedTrix_Settings {
 		return (bool) $this->all()['webmcp'];
 	}
 
+	public function ai_badge_enabled(): bool {
+		return (bool) $this->all()['ai_badge'];
+	}
+
 	public function product_cache_ttl(): int {
 		return self::clamp_ttl( $this->all()['product_cache_ttl'] ?? DAY_IN_SECONDS );
 	}
@@ -297,6 +302,7 @@ final class FeedTrix_Settings {
 			'json_ld'      => empty( $input['json_ld'] ) ? 0 : 1,
 			'faq_tab'      => empty( $input['faq_tab'] ) ? 0 : 1,
 			'webmcp'       => empty( $input['webmcp'] ) ? 0 : 1,
+			'ai_badge'     => empty( $input['ai_badge'] ) ? 0 : 1,
 		);
 		// cache times are set from FeedTrix only; the settings form keeps them
 		foreach ( array( 'product_cache_ttl', 'llms_cache_ttl' ) as $key ) {
@@ -308,8 +314,64 @@ final class FeedTrix_Settings {
 		if ( '' === $values['endpoint'] ) {
 			$values['endpoint'] = self::DEFAULTS['endpoint'];
 		}
+		if ( ! empty( $input['_feeds'] ) ) { // the settings form also sends the feed switches (stored in FeedTrix)
+			$this->save_feeds( $input );
+		}
 
 		return $values;
+	}
+
+	/** Feed switches: FeedTrix serves the feeds, so it stores them (POST /plugin/feeds). */
+	public const FEED_KEYS = array( 'feed_google', 'feed_acp', 'feed_meta' );
+
+	/** @param array<string, mixed> $input */
+	private function save_feeds( array $input ): void {
+		static $done = false; // sanitize runs twice when the option is created
+		if ( $done ) {
+			return;
+		}
+		$done  = true;
+		$feeds = array();
+		foreach ( self::FEED_KEYS as $key ) {
+			$feeds[ $key ] = ! empty( $input[ $key ] );
+		}
+		$response = ( new FeedTrix_Client( $this ) )->post( '/plugin/feeds', $feeds, true );
+		delete_transient( 'feedtrix_summary_' . md5( $this->shop_id() . get_user_locale() ) );
+		if ( is_wp_error( $response ) || 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
+			add_settings_error( self::OPTION, 'feedtrix_feeds', __( 'Settings saved, but FeedTrix did not respond, so the feed switches were not changed. Try again in a moment.', 'feedtrix' ), 'warning' );
+		}
+	}
+
+	/**
+	 * @param array<string, mixed>|null $summary
+	 * @return array<string, bool> state of the feed switches (on until FeedTrix says otherwise)
+	 */
+	private static function feed_switches( ?array $summary ): array {
+		$saved = is_array( $summary['feed_switches'] ?? null ) ? $summary['feed_switches'] : array();
+		$out   = array();
+		foreach ( self::FEED_KEYS as $key ) {
+			$out[ $key ] = (bool) ( $saved[ $key ] ?? true );
+		}
+
+		return $out;
+	}
+
+	/** @return array<string, array{title: string, description: string}> */
+	private function feed_features(): array {
+		return array(
+			'feed_google' => array(
+				'title'       => __( 'Google Merchant Center feed (checkout through UCP)', 'feedtrix' ),
+				'description' => __( 'Product feed for Google Merchant Center with the native_commerce attribute, and the store UCP profile.', 'feedtrix' ),
+			),
+			'feed_acp'    => array(
+				'title'       => __( 'ChatGPT feed (ACP)', 'feedtrix' ),
+				'description' => __( 'Product feed for ChatGPT Business Hub. Shopping in ChatGPT is available only in the US for now.', 'feedtrix' ),
+			),
+			'feed_meta'   => array(
+				'title'       => __( 'Meta feed (Facebook, Instagram, Meta AI)', 'feedtrix' ),
+				'description' => __( 'Product catalog feed for Meta Commerce Manager.', 'feedtrix' ),
+			),
+		);
 	}
 
 	private ?FeedTrix_Onboarding $onboarding = null;
@@ -474,6 +536,11 @@ final class FeedTrix_Settings {
 				'title'       => __( 'Tools for AI agents in the browser (WebMCP)', 'feedtrix' ),
 				'description' => __( 'AI agents in the browser can search products, check shipping and add to the cart through store tools instead of clicking. The customer always confirms payment.', 'feedtrix' ),
 				'icon'        => '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+			),
+			'ai_badge'     => array(
+				'title'       => __( 'Show the "AI-ready store" badge in the footer', 'feedtrix' ),
+				'description' => __( 'A small badge at the bottom of the store with a link to your public AI readiness report on FeedTrix. Customers see that the store is prepared for ChatGPT and Gemini.', 'feedtrix' ),
+				'icon'        => '<path d="M12 3l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 21l-2.6-1.9-3.2.1-1-3L2.6 14.3l1-3-1-3 2.6-1.9 1-3 3.2.1z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
 			),
 		);
 	}
@@ -649,12 +716,13 @@ final class FeedTrix_Settings {
 	 * @return array<string, mixed>|null null when FeedTrix does not respond
 	 */
 	public function summary(): ?array {
-		$key    = 'feedtrix_summary_' . md5( $this->shop_id() );
+		$locale = get_user_locale();
+		$key    = 'feedtrix_summary_' . md5( $this->shop_id() . $locale );
 		$cached = get_transient( $key );
 		if ( is_array( $cached ) ) {
 			return $cached;
 		}
-		$response = ( new FeedTrix_Client( $this ) )->post( '/plugin/summary', array(), true );
+		$response = ( new FeedTrix_Client( $this ) )->post( '/plugin/summary', array( 'locale' => $locale ), true );
 		if ( is_wp_error( $response ) || 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
 			return null;
 		}
@@ -675,7 +743,7 @@ final class FeedTrix_Settings {
 	private function render_dashboard( string $tab, array $notice ): void {
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- cache refresh only
 		if ( isset( $_GET['refresh'] ) ) {
-			delete_transient( 'feedtrix_summary_' . md5( $this->shop_id() ) );
+			delete_transient( 'feedtrix_summary_' . md5( $this->shop_id() . get_user_locale() ) );
 		}
 		$s       = $this->summary();
 		$account = $this->account();
@@ -683,7 +751,8 @@ final class FeedTrix_Settings {
 		$host    = (string) wp_parse_url( home_url(), PHP_URL_HOST );
 		$values  = $this->all();
 		$date    = static fn ( $iso, string $format ): string => $iso ? (string) wp_date( $format, (int) strtotime( (string) $iso ) ) : '';
-		$feeds   = $s && is_array( $s['feeds'] ?? null ) ? array_filter( $s['feeds'] ) : array();
+		$switch  = self::feed_switches( $s );
+		$feeds   = $s && is_array( $s['feeds'] ?? null ) ? array_filter( $s['feeds'], static fn ( $url, $name ) => $url && ( $switch[ 'feed_' . $name ] ?? true ), ARRAY_FILTER_USE_BOTH ) : array();
 		?>
 		<div class="wrap">
 		<h1 class="screen-reader-text">FeedTrix</h1>
@@ -745,6 +814,19 @@ final class FeedTrix_Settings {
 								<span><b><?php echo esc_html( $feature['title'] ); ?></b><br><span class="muted small"><?php echo esc_html( $feature['description'] ); ?></span>
 									<?php if ( 'json_ld' === $key ) : ?><br><span class="small warn-text"><?php esc_html_e( 'This is the main feature of the module. Without it Google and AI will not see the attributes or FAQ of your products.', 'feedtrix' ); ?></span><?php endif; ?></span>
 								<input type="checkbox" class="switch" id="ftx-set-<?php echo esc_attr( $key ); ?>" name="<?php echo esc_attr( self::OPTION . '[' . $key . ']' ); ?>" value="1" <?php checked( (bool) $values[ $key ] ); ?>>
+							</label>
+						</li>
+						<?php endforeach; ?>
+					</ul>
+					<h3 class="toggles-head"><?php esc_html_e( 'Product feeds', 'feedtrix' ); ?></h3>
+					<p class="muted small"><?php esc_html_e( 'Feeds are served by FeedTrix. A feed that is off returns 404 at its address.', 'feedtrix' ); ?></p>
+					<input type="hidden" name="<?php echo esc_attr( self::OPTION . '[_feeds]' ); ?>" value="1">
+					<ul class="toggles">
+						<?php foreach ( $this->feed_features() as $key => $feature ) : ?>
+						<li>
+							<label for="ftx-set-<?php echo esc_attr( $key ); ?>">
+								<span><b><?php echo esc_html( $feature['title'] ); ?></b><br><span class="muted small"><?php echo esc_html( $feature['description'] ); ?></span></span>
+								<input type="checkbox" class="switch" id="ftx-set-<?php echo esc_attr( $key ); ?>" name="<?php echo esc_attr( self::OPTION . '[' . $key . ']' ); ?>" value="1" <?php checked( $switch[ $key ] ); ?>>
 							</label>
 						</li>
 						<?php endforeach; ?>
@@ -882,7 +964,7 @@ final class FeedTrix_Settings {
 					</div>
 					<div class="check">
 						<span class="ico g-pink" style="width:34px;height:34px"><?php echo self::dash_icon( 'cart' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-						<div><b><?php esc_html_e( 'AI shopping', 'feedtrix' ); ?></b><span class="state <?php echo $feeds ? 'ok' : 'warn'; ?>"><?php echo $feeds ? esc_html__( 'Feeds ready', 'feedtrix' ) : esc_html__( 'Preparing', 'feedtrix' ); ?></span><small><?php esc_html_e( 'ChatGPT, Google Merchant and Meta.', 'feedtrix' ); ?></small></div>
+						<div><b><?php esc_html_e( 'AI shopping', 'feedtrix' ); ?></b><?php if ( ! array_filter( $switch ) ) : ?><span class="state"><?php esc_html_e( 'Off in Settings', 'feedtrix' ); ?></span><?php else : ?><span class="state <?php echo $feeds ? 'ok' : 'warn'; ?>"><?php echo $feeds ? esc_html__( 'Feeds ready', 'feedtrix' ) : esc_html__( 'Preparing', 'feedtrix' ); ?></span><?php endif; ?><small><?php esc_html_e( 'ChatGPT, Google Merchant and Meta.', 'feedtrix' ); ?></small></div>
 					</div>
 				</div>
 			</section>

@@ -45,6 +45,7 @@ final class FeedTrix_Plugin {
 		( new FeedTrix_Review() )->register();
 		( new FeedTrix_Bot_Stats( $this->settings ) )->register();
 		( new FeedTrix_Site_Health( $this->settings ) )->register();
+		( new FeedTrix_Badge( $this->settings ) )->register();
 
 		// a new plugin version may add rewrite rules (e.g. /{key}.txt): flush them once after an update
 		add_action( 'init', array( $this, 'maybe_upgrade' ), 99 );
