@@ -20,7 +20,7 @@ final class FeedTrix_Commerce {
 	/** GTIN/EAN meta keys of popular plugins (used when the WooCommerce 9.2+ field is empty). */
 	private const GTIN_META = array( '_gtin', '_ean', '_barcode', 'hwp_product_gtin', '_wpm_gtin_code', '_alg_ean', '_wpsso_product_gtin13', '_ts_gtin' );
 
-	/** MPN meta keys of popular plugins. */
+	/** MPN meta keys of popular plugins (used when the WooCommerce 11.4+ field is empty). */
 	private const MPN_META = array( '_mpn', 'hwp_product_mpn', '_wpm_mpn', '_ts_mpn' );
 
 	public function register(): void {
@@ -55,7 +55,7 @@ final class FeedTrix_Commerce {
 		return array(
 			'brand' => self::brand( $product ),
 			'gtin'  => self::meta_or_field( $product, 'get_global_unique_id', self::GTIN_META ),
-			'mpn'   => self::meta_or_field( $product, '', self::MPN_META ),
+			'mpn'   => self::mpn( $product ),
 		);
 	}
 
@@ -89,6 +89,19 @@ final class FeedTrix_Commerce {
 			}
 		}
 		return '';
+	}
+
+	/**
+	 * WooCommerce 11.4+ has its own MPN field stored under _mpn: reading that key with get_meta() logs a doing_it_wrong notice,
+	 * so the getter is used there and the key is skipped.
+	 *
+	 * @param WC_Product $product Product.
+	 */
+	private static function mpn( $product ): string {
+		if ( method_exists( $product, 'get_mpn' ) ) {
+			return self::meta_or_field( $product, 'get_mpn', array_diff( self::MPN_META, array( '_mpn' ) ) );
+		}
+		return self::meta_or_field( $product, '', self::MPN_META );
 	}
 
 	/**

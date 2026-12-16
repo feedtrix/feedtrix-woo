@@ -4,7 +4,7 @@ Tags: llms.txt, ai, chatgpt, woocommerce, webmcp
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,6 +121,9 @@ FeedTrix terms of service: https://feedtrix.com/terms
 FeedTrix privacy policy: https://feedtrix.com/privacy
 
 == Changelog ==
+
+= 1.7.1 =
+* WooCommerce 11.4: the manufacturer part number (MPN) for product feeds is read from the new WooCommerce field, without notices in the error log. Older WooCommerce versions and MPN fields of other plugins work as before.
 
 = 1.7.0 =
 * New: "AI-ready store" badge in the store footer with a link to the public AI readiness report (off by default, switch in Settings).

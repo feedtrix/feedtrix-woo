@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce 1.7.0\n"
+"Project-Id-Version: FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce 1.7.1\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: FeedTrix\n"
 "Language-Team: FeedTrix\n"
