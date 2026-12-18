@@ -161,16 +161,16 @@ msgid "New customers"
 msgstr "Nuevos clientes"
 
 #: includes/class-feedtrix-settings.php:466
-msgid "AI recommends your products and links to your store"
-msgstr "La IA recomienda tus productos y enlaza a tu tienda"
+msgid "AI assistants can read your catalog and link to your store"
+msgstr "Los asistentes de IA pueden leer tu catálogo y enlazar a tu tienda"
 
 #: includes/class-feedtrix-settings.php:470
-msgid "Get your store recommended by ChatGPT, Perplexity and Claude"
-msgstr "Haz que ChatGPT, Perplexity y Claude recomienden tu tienda"
+msgid "Make your store readable for ChatGPT, Perplexity and Claude"
+msgstr "Haz que tu tienda sea legible para ChatGPT, Perplexity y Claude"
 
 #: includes/class-feedtrix-settings.php:471
-msgid "More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI understands it, recommends your products and sends buyers to your store."
-msgstr "Cada vez más clientes preguntan a los asistentes de IA qué comprar. FeedTrix prepara tu catálogo para que la IA lo entienda, recomiende tus productos y envíe compradores a tu tienda."
+msgid "More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants can read it, with current prices, availability and links to your store."
+msgstr "Cada vez más clientes preguntan a los asistentes de IA qué comprar. FeedTrix prepara tu catálogo para que los asistentes de IA puedan leerlo, con precios actuales, disponibilidad y enlaces a tu tienda."
 
 #: includes/class-feedtrix-settings.php:485
 msgid "Visible in AI answers"
@@ -249,8 +249,8 @@ msgid "What your customer sees"
 msgstr "Lo que ve tu cliente"
 
 #: includes/class-feedtrix-settings.php:586
-msgid "This is how an AI assistant can recommend your store once it knows your catalog."
-msgstr "Así puede un asistente de IA recomendar tu tienda cuando conoce tu catálogo."
+msgid "An example of how an AI assistant can show your product once it can read your catalog. Whether and when it does is up to the assistant."
+msgstr "Un ejemplo de cómo un asistente de IA puede mostrar tu producto cuando puede leer tu catálogo. Si lo hace y cuándo, lo decide el asistente."
 
 #: includes/class-feedtrix-settings.php:588
 msgid "Up-to-date prices and availability"
@@ -461,8 +461,8 @@ msgstr "robots.txt bloquea bots de IA"
 #. translators: %s: list of bot names
 #: includes/class-feedtrix-site-health.php:110
 #, php-format
-msgid "These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini will not recommend your products: %s. Remove their \"Disallow: /\" rules from robots.txt (often added by a security or SEO plugin)."
-msgstr "Estos bots no pueden leer tu tienda, así que ChatGPT, Perplexity, Claude o Gemini no recomendarán tus productos: %s. Quita sus reglas \"Disallow: /\" del robots.txt (a menudo las añade un plugin de seguridad o SEO)."
+msgid "These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini cannot use your current catalog: %s. Remove their \"Disallow: /\" rules from robots.txt (often added by a security or SEO plugin)."
+msgstr "Estos bots no pueden leer tu tienda, así que ChatGPT, Perplexity, Claude o Gemini no pueden usar tu catálogo actual: %s. Quita sus reglas \"Disallow: /\" del robots.txt (a menudo las añade un plugin de seguridad o SEO)."
 
 #: includes/class-feedtrix-site-health.php:117
 msgid "ChatGPT, Perplexity, Claude and Gemini bots can read your store."
@@ -761,8 +761,8 @@ msgid "In Meta Commerce Manager choose Catalog → Data sources → Add products
 msgstr "En Meta Commerce Manager elige Catálogo → Orígenes de datos → Añadir productos → Feed de datos → Feed programado, pega esta dirección y configura la descarga diaria. El asistente de compras de Meta AI (Muse) puede recomendar productos de tu catálogo de Meta."
 
 #: includes/class-feedtrix-bot-stats.php:91
-msgid "Traffic from AI assistants usually starts after a few weeks: AI bots visit the store first, and only later do assistants start recommending products and sending customers."
-msgstr "El tráfico de los asistentes de IA suele llegar al cabo de unas semanas: primero los bots de IA visitan la tienda y solo después los asistentes empiezan a recomendar productos y enviar clientes."
+msgid "AI bots visit the store first. Whether and when AI assistants show your products and send customers is decided by the assistants, not by FeedTrix."
+msgstr "Primero los bots de IA visitan la tienda. Si los asistentes de IA muestran tus productos y envían clientes, y cuándo, lo deciden los asistentes, no FeedTrix."
 
 #: includes/class-feedtrix-badge.php:34
 msgid "AI-ready store"

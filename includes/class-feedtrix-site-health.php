@@ -107,7 +107,7 @@ final class FeedTrix_Site_Health {
 				__( 'robots.txt blocks AI bots', 'feedtrix' ),
 				sprintf(
 					/* translators: %s: list of bot names */
-					esc_html__( 'These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini will not recommend your products: %s. Remove their "Disallow: /" rules from robots.txt (often added by a security or SEO plugin).', 'feedtrix' ),
+					esc_html__( 'These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini cannot use your current catalog: %s. Remove their "Disallow: /" rules from robots.txt (often added by a security or SEO plugin).', 'feedtrix' ),
 					implode( ', ', array_map( static fn ( string $bot ): string => '<code>' . esc_html( $bot ) . '</code>', $blocked ) )
 				),
 				array( 'actions' => $this->audit_link() )

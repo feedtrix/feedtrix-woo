@@ -43,8 +43,20 @@ final class FeedTrix_Llms_Txt {
 		add_rewrite_rule( '^llms-full\.txt$', 'index.php?' . self::QUERY_VAR . '=full', 'top' );
 		add_rewrite_rule( '^llms-full/([1-9][0-9]{0,3})\.txt$', 'index.php?' . self::QUERY_VAR . '=full-$matches[1]', 'top' );
 		add_rewrite_rule( '^\.well-known/ard\.json$', 'index.php?' . self::QUERY_VAR . '=ard', 'top' );
-		add_rewrite_rule( '^\.well-known/ucp$', 'index.php?' . self::QUERY_VAR . '=ucp', 'top' );
+		if ( ! self::woo_ucp_enabled() ) {
+			add_rewrite_rule( '^\.well-known/ucp$', 'index.php?' . self::QUERY_VAR . '=ucp', 'top' );
+		}
 		add_rewrite_rule( '^agents\.md$', 'index.php?' . self::QUERY_VAR . '=agents', 'top' );
+	}
+
+	/**
+	 * WooCommerce 11.4+ serves its own UCP profile at /.well-known/ucp when its UCP feature is on;
+	 * the store's own profile then wins and FeedTrix does not serve that address.
+	 */
+	public static function woo_ucp_enabled(): bool {
+		$utils = '\\Automattic\\WooCommerce\\StoreApi\\Utilities\\Ucp\\Utils';
+
+		return class_exists( $utils ) && method_exists( $utils, 'is_enabled' ) && (bool) $utils::is_enabled();
 	}
 
 	/**
@@ -61,7 +73,7 @@ final class FeedTrix_Llms_Txt {
 			return 'ard.json';
 		}
 		if ( 'ucp' === $file ) {
-			return 'ucp';
+			return self::woo_ucp_enabled() ? null : 'ucp';
 		}
 		if ( 'agents' === $file ) {
 			return 'agents.md';

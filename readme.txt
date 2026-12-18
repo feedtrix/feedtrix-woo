@@ -4,17 +4,17 @@ Tags: llms.txt, ai, chatgpt, woocommerce, webmcp
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.7.1
+Stable tag: 1.7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Get your WooCommerce store found in ChatGPT and AI search: free AI audit, llms.txt, WebMCP, feeds for ChatGPT, Google and Meta, sales from AI.
+Product data that ChatGPT and AI search can read: free AI audit, llms.txt, WebMCP, feeds for ChatGPT, Google and Meta, sales from AI.
 
 == Description ==
 
-Make your WooCommerce store visible in ChatGPT, Google AI Overviews, Perplexity, Claude, Gemini, Copilot and Meta AI. FeedTrix is an AI search optimization (AEO / GEO) plugin: it runs a free AI readiness audit, serves llms.txt, adds AI-ready product structured data and WebMCP tools for AI shopping agents, and shows which sales came from AI.
+Make your WooCommerce product data readable for ChatGPT, Google AI Overviews, Perplexity, Claude, Gemini, Copilot and Meta AI. FeedTrix is an AI search optimization (AEO / GEO) plugin: it runs a free AI readiness audit, serves llms.txt, adds AI-ready product structured data and WebMCP tools for AI shopping agents, and shows which sales came from AI.
 
-More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants understand it, recommend your products and send buyers to your store.
+More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants can read accurate, current data about your products. Each assistant decides which products it shows.
 
 **Free without an account:** the AI readiness audit, a basic /llms.txt built from your catalog, WebMCP tools for AI agents in the browser and AI search checks in Site Health. **With a FeedTrix account** (14-day free trial, then a paid plan): full /llms.txt and /llms-full.txt with AI descriptions, AI-ready structured data, an MCP server for AI agents, AI bot statistics, sales from AI and IndexNow.
 
@@ -25,13 +25,13 @@ More and more customers ask AI assistants what to buy. FeedTrix prepares your ca
 * **Full /llms.txt and /llms-full.txt** (with an account): your whole catalog with AI descriptions, current prices and stock, served from your own domain. A local cache and a fallback copy keep the files available even if the FeedTrix API is slow.
 * **AI-ready structured data (JSON-LD)** on product pages: a description for AI assistants, attributes and questions with answers. It extends the Product data of WooCommerce, Yoast SEO or Rank Math instead of duplicating it. Price and availability always come from your store.
 * **Questions and answers tab** on product pages (optional, off by default).
-* **Instant updates**: price and stock changes are sent to FeedTrix right away (HMAC-signed webhooks), so AI assistants never see outdated prices.
+* **Instant updates**: price and stock changes are sent to FeedTrix right away (HMAC-signed webhooks), so your llms.txt, feeds and MCP server stay current.
 * **AI bot statistics** (with an account): visits from GPTBot, PerplexityBot, ClaudeBot, Meta AI and other AI crawlers in a WordPress dashboard widget and in the FeedTrix dashboard, with no personal data.
 * **Site Health checks** (no account needed): Tools → Site Health warns when robots.txt blocks ChatGPT, Perplexity, Claude or Gemini bots, and checks llms.txt and WebMCP.
 * **Sales from AI**: paid orders from customers who came from ChatGPT, Perplexity, Claude, Gemini, Copilot or Meta AI in the last 30 days, in one report in the FeedTrix dashboard.
 * **IndexNow**: the verification file (/{key}.txt) for fast indexing of changes in Bing and ChatGPT Search.
 * **WebMCP tools for AI agents in the browser** (no account needed): AI agents built into the browser (such as Gemini in Chrome) can browse categories, search and compare products, read product details, check shipping and add to the cart through 11 store tools instead of clicking around the page. The tools run in the customer's own session through the WooCommerce Store API, no data is sent to FeedTrix, and the customer always confirms payment. Browsers without WebMCP ignore them.
-* **Product feeds for ChatGPT, Google and Meta** (with an account): ready-made feed URLs for Google Merchant Center (XML), ChatGPT shopping (OpenAI product feed, JSONL) and the Meta catalog (XML) used by the Meta AI shopping assistant (Muse) and by shops and ads on Facebook and Instagram, updated with every price and stock change. Brand, GTIN/EAN and MPN are included, and the FeedTrix dashboard shows which products are missing a brand, EAN or image. Shoppers find your products in AI and buy in your store.
+* **Product feeds for ChatGPT, Google and Meta** (with an account): ready-made feed URLs for Google Merchant Center (XML), ChatGPT shopping (OpenAI product feed, JSONL) and the Meta catalog (XML) used by the Meta AI shopping assistant (Muse) and by shops and ads on Facebook and Instagram, updated with every price and stock change. Brand, GTIN/EAN and MPN are included, and the FeedTrix dashboard shows which products are missing a brand, EAN or image. The purchase always takes place in your store.
 * **MCP server for AI agents**: FeedTrix gives your store its own Model Context Protocol server. AI assistants and shopping agents (Claude, ChatGPT and others) can search your catalog, compare products and check live prices and stock. Its address is listed in /llms.txt; sales from it are counted in "Sales from AI".
 
 Available in English, Polish, German, Spanish, French and Italian.
@@ -47,7 +47,7 @@ Available in English, Polish, German, Spanish, French and Italian.
 
 = How do I get my WooCommerce store into ChatGPT? =
 
-ChatGPT, Perplexity and other AI assistants recommend products they can read and trust: a clear catalog with current prices, product structured data, open access for AI bots in robots.txt and an llms.txt file. Run the free audit in WooCommerce → FeedTrix to see what your store is missing; FeedTrix fixes most of it automatically after you connect the store.
+Make your catalog easy to read: current prices and stock, product structured data, open access for AI bots in robots.txt and an llms.txt file. No plugin can guarantee that ChatGPT shows your products, because the assistant decides. Run the free audit in WooCommerce → FeedTrix to see what your store is missing; FeedTrix fixes most of it automatically after you connect the store.
 
 = What is llms.txt? =
 
@@ -63,11 +63,11 @@ WebMCP tools work in the customer's browser while your store is open. The MCP se
 
 = Is this SEO for AI (AEO / GEO)? =
 
-Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) mean making your content easy for AI assistants to find, understand and recommend. FeedTrix does this for WooCommerce product catalogs and measures the result: AI bot visits and sales from AI.
+Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) mean making your content easy for AI assistants to find and understand. FeedTrix does this for WooCommerce product catalogs and reports AI bot visits and sales from AI.
 
-= Can my products appear in ChatGPT shopping and Google? =
+= Can I submit my products to ChatGPT shopping and Google? =
 
-Yes. With a FeedTrix account, WooCommerce → FeedTrix shows two feed URLs: one for Google Merchant Center (free product listings, including AI Mode) and one for ChatGPT shopping results (submitted through OpenAI's merchant form). The feeds are built from your catalog and stay up to date. Customers find the product in AI and check out in your store.
+Yes. With a FeedTrix account, WooCommerce → FeedTrix shows two feed URLs: one for Google Merchant Center (free product listings, including AI Mode) and one for ChatGPT shopping results (submitted through OpenAI's merchant form). The feeds are built from your catalog and stay up to date. Google and OpenAI review the feeds and decide which products to show. Customers check out in your store.
 
 = Do I need a FeedTrix account? =
 
@@ -91,7 +91,7 @@ None. For "Sales from AI" the plugin sends only the order number, totals, curren
 
 == Screenshots ==
 
-1. Overview: connection status, features working in your store and a preview of how an AI assistant recommends your products.
+1. Overview: connection status, features working in your store and an example conversation with an AI assistant.
 2. Settings: store keys and switches for each feature.
 3. The /llms.txt file served from the store's domain (a Polish demo store; the file is written in your store's language).
 4. Free AI readiness audit in WooCommerce → FeedTrix: score, sections and what to fix first.
@@ -121,6 +121,10 @@ FeedTrix terms of service: https://feedtrix.com/terms
 FeedTrix privacy policy: https://feedtrix.com/privacy
 
 == Changelog ==
+
+= 1.7.2 =
+* WooCommerce 11.4: when the WooCommerce UCP feature is on, the store's own UCP profile at /.well-known/ucp is served by WooCommerce and FeedTrix no longer registers that address. With the feature off, FeedTrix serves the profile as before.
+* Texts in Settings, AI bot statistics and Site Health no longer suggest that AI assistants will recommend your products: FeedTrix makes the catalog readable for them, and whether and when they show it is up to the assistants.
 
 = 1.7.1 =
 * WooCommerce 11.4: the manufacturer part number (MPN) for product feeds is read from the new WooCommerce field, without notices in the error log. Older WooCommerce versions and MPN fields of other plugins work as before.

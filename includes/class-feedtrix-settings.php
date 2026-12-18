@@ -463,12 +463,12 @@ final class FeedTrix_Settings {
 			array( $icon( '<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/>' ), __( 'Your store', 'feedtrix' ), __( 'WooCommerce products, prices and stock', 'feedtrix' ), false ),
 			array( $icon( '<path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/>' ), 'FeedTrix', __( 'Writes /llms.txt, structured data and AI descriptions', 'feedtrix' ), true ),
 			array( $icon( '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>' ), __( 'AI assistants', 'feedtrix' ), 'ChatGPT, Perplexity, Claude, Gemini', false ),
-			array( $icon( '<circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 11.2a1.5 1.5 0 0 0 1.5 1.1h8.4a1.5 1.5 0 0 0 1.5-1.1L21 7H6"/>' ), __( 'New customers', 'feedtrix' ), __( 'AI recommends your products and links to your store', 'feedtrix' ), false ),
+			array( $icon( '<circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 11.2a1.5 1.5 0 0 0 1.5 1.1h8.4a1.5 1.5 0 0 0 1.5-1.1L21 7H6"/>' ), __( 'New customers', 'feedtrix' ), __( 'AI assistants can read your catalog and link to your store', 'feedtrix' ), false ),
 		);
 		?>
 		<section class="feedtrix-hero">
-			<h2><?php esc_html_e( 'Get your store recommended by ChatGPT, Perplexity and Claude', 'feedtrix' ); ?></h2>
-			<p class="lead"><?php esc_html_e( 'More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI understands it, recommends your products and sends buyers to your store.', 'feedtrix' ); ?></p>
+			<h2><?php esc_html_e( 'Make your store readable for ChatGPT, Perplexity and Claude', 'feedtrix' ); ?></h2>
+			<p class="lead"><?php esc_html_e( 'More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants can read it, with current prices, availability and links to your store.', 'feedtrix' ); ?></p>
 
 			<div class="feedtrix-flow">
 				<?php foreach ( $steps as $i => $step ) : ?>
@@ -583,7 +583,7 @@ final class FeedTrix_Settings {
 		<section class="feedtrix-card feedtrix-preview">
 			<div class="feedtrix-preview-text">
 				<h2><?php esc_html_e( 'What your customer sees', 'feedtrix' ); ?></h2>
-				<p class="description"><?php esc_html_e( 'This is how an AI assistant can recommend your store once it knows your catalog.', 'feedtrix' ); ?></p>
+				<p class="description"><?php esc_html_e( 'An example of how an AI assistant can show your product once it can read your catalog. Whether and when it does is up to the assistant.', 'feedtrix' ); ?></p>
 				<ul class="feedtrix-checks">
 					<li><?php esc_html_e( 'Up-to-date prices and availability', 'feedtrix' ); ?></li>
 					<li><?php esc_html_e( 'A direct link to the product in your store', 'feedtrix' ); ?></li>

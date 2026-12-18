@@ -88,7 +88,7 @@ final class FeedTrix_Bot_Stats {
 			<?php else : ?>
 				<p class="description"><?php esc_html_e( 'No AI bot visits yet. They usually appear within a few days after /llms.txt is available.', 'feedtrix' ); ?></p>
 			<?php endif; ?>
-			<p class="description"><?php esc_html_e( 'Traffic from AI assistants usually starts after a few weeks: AI bots visit the store first, and only later do assistants start recommending products and sending customers.', 'feedtrix' ); ?></p>
+			<p class="description"><?php esc_html_e( 'AI bots visit the store first. Whether and when AI assistants show your products and send customers is decided by the assistants, not by FeedTrix.', 'feedtrix' ); ?></p>
 			<p>
 				<?php if ( '' !== $this->settings->panel_url() ) : ?>
 					<a href="<?php echo esc_url( $this->settings->panel_url() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Pages read by AI and sales from AI in the FeedTrix panel', 'feedtrix' ); ?> →</a>
