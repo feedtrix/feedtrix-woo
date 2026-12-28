@@ -221,7 +221,10 @@ final class FeedTrix_Llms_Txt {
 
 			return null;
 		}
-		if ( 404 === $code && $page ) {
+		if ( 404 === $code && ( $page || 'ucp' === $file ) ) { // no such file or switched off in FeedTrix
+			if ( $stale_opt ) {
+				delete_option( $stale_opt );
+			}
 			$missing = true;
 
 			return null;

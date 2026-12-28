@@ -1,311 +1,37 @@
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it_IT\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-28T19:59:20+00:00\n"
+"POT-Creation-Date: 2026-11-12T16:14:38+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: FeedTrix for WooCommerce\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T16:14:38+00:00\n"
-"PO-Revision-Date: 2026-11-12T16:14:38+00:00\n"
-"Language: it_IT\n"
 "X-Domain: feedtrix\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: includes/class-feedtrix-settings.php:258
-#: includes/class-feedtrix-settings.php:435
-#: includes/class-feedtrix-settings.php:801
-#: includes/class-feedtrix-settings.php:807
-msgid "Settings"
-msgstr "Impostazioni"
-
-#: includes/class-feedtrix-settings.php:634
-msgid "Features"
-msgstr "Funzionalità"
-
-#: includes/class-feedtrix-settings.php:511
-msgid "Serve /llms.txt"
-msgstr "Servi /llms.txt"
-
-#: includes/class-feedtrix-settings.php:486
-#: includes/class-feedtrix-settings.php:516
-msgid "AI bot statistics"
-msgstr "Statistiche dei bot IA"
-
-#: includes/class-feedtrix-settings.php:442
-#: includes/class-feedtrix-settings.php:766
-msgid "There is an llms.txt file in the WordPress root directory. The web server will serve it instead of the FeedTrix version. Delete it to enable the dynamic file."
-msgstr "Nella directory principale di WordPress è presente un file llms.txt. Il server web lo servirà al posto della versione di FeedTrix. Eliminalo per attivare il file dinamico."
-
-#: includes/class-feedtrix-settings.php:661
-msgid "This plugin was downloaded from the FeedTrix panel and already contains your store keys."
-msgstr "Questo plugin è stato scaricato dal pannello FeedTrix e contiene già le chiavi del tuo negozio."
-
-#: includes/class-feedtrix-settings.php:795
-msgid "Open FeedTrix panel"
-msgstr "Apri il pannello FeedTrix"
-
-#: includes/class-feedtrix-settings.php:668
-#: includes/class-feedtrix-settings.php:1013
-msgid "Disconnect your store from FeedTrix?"
-msgstr "Scollegare il negozio da FeedTrix?"
-
-#: includes/class-feedtrix-settings.php:671
-#: includes/class-feedtrix-settings.php:1016
-msgid "Disconnect"
-msgstr "Scollega"
-
-#: includes/class-feedtrix-settings.php:675
-msgid "Connect your store to FeedTrix"
-msgstr "Collega il tuo negozio a FeedTrix"
-
-#: includes/class-feedtrix-settings.php:664
-#: includes/class-feedtrix-settings.php:684
-msgid "Store Key"
-msgstr "Store Key"
-
-#: includes/class-feedtrix-settings.php:665
-#: includes/class-feedtrix-settings.php:686
-#: includes/class-feedtrix-settings.php:1006
-msgid "API key"
-msgstr "Chiave API"
-
-#: includes/class-feedtrix-onboarding.php:151
-#: includes/class-feedtrix-settings.php:689
-msgid "Connect store"
-msgstr "Collega il negozio"
-
-#: includes/class-feedtrix-onboarding.php:41
-msgid "Enter the Store Key (ftx_…) and the API key from the FeedTrix panel."
-msgstr "Inserisci lo Store Key (ftx_…) e la chiave API dal pannello FeedTrix."
-
-#: includes/class-feedtrix-onboarding.php:60
-msgid "Your store has been disconnected from your FeedTrix account."
-msgstr "Il negozio è stato scollegato dal tuo account FeedTrix."
-
-#: includes/class-feedtrix-onboarding.php:79
-msgid "Unexpected response from FeedTrix."
-msgstr "Risposta inattesa da FeedTrix."
-
-#: includes/class-feedtrix-onboarding.php:100
-msgid "Your store is now connected to your FeedTrix account. We emailed you a link to the panel."
-msgstr "Il negozio è ora collegato al tuo account FeedTrix. Ti abbiamo inviato via email un link al pannello."
-
-#: includes/class-feedtrix-onboarding.php:105
-msgid "You do not have permission to do this."
-msgstr "Non hai i permessi per farlo."
-
-#: includes/class-feedtrix-onboarding.php:149
-msgid "connect your store so that ChatGPT, Perplexity and Claude can learn about your products."
-msgstr "collega il negozio affinché ChatGPT, Perplexity e Claude conoscano la tua offerta."
-
-#: includes/class-feedtrix-plugin.php:121
-msgid "FeedTrix: WooCommerce is not active. Product sync is disabled."
-msgstr "FeedTrix: WooCommerce non è attivo. La sincronizzazione dei prodotti è disattivata."
+#. Plugin Name of the plugin
+#: feedtrix.php:3
+msgid "FeedTrix – ChatGPT & Google Shopping Product Feed, WebMCP for WooCommerce"
+msgstr "FeedTrix – ChatGPT & Google Shopping Product Feed, WebMCP for WooCommerce"
 
 #. Plugin URI of the plugin
-#: feedtrix.php
+#: feedtrix.php:4
 msgid "https://feedtrix.com"
 msgstr "https://feedtrix.com"
 
+#. Description of the plugin
+#: feedtrix.php:5
+msgid "Product feeds for ChatGPT, Google Shopping and Meta, a report of sales from AI, a free AI readiness audit, AI-ready product data (JSON-LD) and WebMCP tools for AI agents."
+msgstr "Feed prodotti per ChatGPT, Google Shopping e Meta, report delle vendite dall’IA, audit gratuito di prontezza per l’IA, dati prodotto per l’IA (JSON-LD) e strumenti WebMCP per agenti IA."
+
 #. Author of the plugin
-#: feedtrix.php
+#: feedtrix.php:9
 msgid "FeedTrix"
 msgstr "FeedTrix"
-
-#: includes/class-feedtrix-settings.php:521
-msgid "Sales from AI (order attribution)"
-msgstr "Vendite dall'IA (attribuzione degli ordini)"
-
-#: includes/class-feedtrix-json-ld.php:238
-#: includes/class-feedtrix-json-ld.php:241
-msgid "Questions and answers"
-msgstr "Domande e risposte"
-
-#: includes/class-feedtrix-settings.php:526
-msgid "FeedTrix structured data (JSON-LD) on product pages"
-msgstr "Dati strutturati FeedTrix (JSON-LD) nelle pagine prodotto"
-
-#: includes/class-feedtrix-settings.php:531
-msgid "Show the questions and answers tab on product pages"
-msgstr "Mostra la scheda domande e risposte nelle pagine prodotto"
-
-#: includes/class-feedtrix-settings.php:677
-msgid "Add this store in the FeedTrix panel, then copy its keys from: Shops → your shop → Integration keys."
-msgstr "Aggiungi questo negozio nel pannello FeedTrix, poi copia le sue chiavi da: Negozi → il tuo negozio → Chiavi di integrazione."
-
-#: includes/class-feedtrix-settings.php:434
-#: includes/class-feedtrix-settings.php:800
-msgid "Overview"
-msgstr "Panoramica"
-
-#: includes/class-feedtrix-settings.php:463
-msgid "Your store"
-msgstr "Il tuo negozio"
-
-#: includes/class-feedtrix-settings.php:463
-msgid "WooCommerce products, prices and stock"
-msgstr "Prodotti, prezzi e disponibilità di WooCommerce"
-
-#: includes/class-feedtrix-settings.php:464
-msgid "Writes /llms.txt, structured data and AI descriptions"
-msgstr "Genera /llms.txt, dati strutturati e descrizioni con IA"
-
-#: includes/class-feedtrix-settings.php:465
-msgid "AI assistants"
-msgstr "Assistenti IA"
-
-#: includes/class-feedtrix-settings.php:466
-msgid "New customers"
-msgstr "Nuovi clienti"
-
-#: includes/class-feedtrix-settings.php:466
-msgid "AI assistants can read your catalog and link to your store"
-msgstr "Gli assistenti AI possono leggere il tuo catalogo e linkare il tuo negozio"
-
-#: includes/class-feedtrix-settings.php:470
-msgid "Make your store readable for ChatGPT, Perplexity and Claude"
-msgstr "Rendi il tuo negozio leggibile per ChatGPT, Perplexity e Claude"
-
-#: includes/class-feedtrix-settings.php:471
-msgid "More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants can read it, with current prices, availability and links to your store."
-msgstr "Sempre più clienti chiedono agli assistenti AI cosa comprare. FeedTrix prepara il tuo catalogo in modo che gli assistenti AI possano leggerlo, con prezzi aggiornati, disponibilità e link al tuo negozio."
-
-#: includes/class-feedtrix-settings.php:485
-msgid "Visible in AI answers"
-msgstr "Visibile nelle risposte dell'IA"
-
-#: includes/class-feedtrix-settings.php:485
-msgid "/llms.txt and JSON-LD generated from your catalog, updated after every price or stock change."
-msgstr "/llms.txt e JSON-LD generati dal tuo catalogo, aggiornati a ogni cambio di prezzo o disponibilità."
-
-#: includes/class-feedtrix-settings.php:486
-msgid "See which AI bots visit your store and which pages they read."
-msgstr "Scopri quali bot IA visitano il tuo negozio e quali pagine leggono."
-
-#: includes/class-feedtrix-settings.php:487
-msgid "Sales from AI"
-msgstr "Vendite dall'IA"
-
-#: includes/class-feedtrix-settings.php:487
-msgid "Orders from customers who came from AI assistants, in one report."
-msgstr "Gli ordini dei clienti arrivati dagli assistenti IA, in un unico report."
-
-#: includes/class-feedtrix-settings.php:492
-msgid "Sign up in FeedTrix"
-msgstr "Registrati su FeedTrix"
-
-#: includes/class-feedtrix-settings.php:493
-msgid "Add your store and copy its keys"
-msgstr "Aggiungi il negozio e copia le sue chiavi"
-
-#: includes/class-feedtrix-settings.php:494
-msgid "Paste the keys in Settings"
-msgstr "Incolla le chiavi nelle Impostazioni"
-
-#: includes/class-feedtrix-settings.php:497
-msgid "Sign up"
-msgstr "Registrati"
-
-#: includes/class-feedtrix-settings.php:498
-msgid "I already have keys"
-msgstr "Ho già le chiavi"
-
-#: includes/class-feedtrix-settings.php:512
-msgid "A file for AI bots with your catalog, served from your domain."
-msgstr "Un file per i bot IA con il tuo catalogo, servito dal tuo dominio."
-
-#: includes/class-feedtrix-settings.php:517
-msgid "Counts visits of AI bots (no personal data) and sends them to FeedTrix every hour."
-msgstr "Conta le visite dei bot IA (senza dati personali) e le invia a FeedTrix ogni ora."
-
-#: includes/class-feedtrix-settings.php:522
-msgid "Marks paid orders from customers who came from AI assistants in the last 30 days."
-msgstr "Segna gli ordini pagati dei clienti arrivati dagli assistenti IA negli ultimi 30 giorni."
-
-#: includes/class-feedtrix-settings.php:527
-msgid "Adds AI descriptions, attributes and FAQ to the product data read by AI and search engines."
-msgstr "Aggiunge descrizioni IA, attributi e FAQ ai dati di prodotto letti dall'IA e dai motori di ricerca."
-
-#: includes/class-feedtrix-settings.php:532
-msgid "A visible tab with questions and answers prepared by FeedTrix."
-msgstr "Una scheda visibile con domande e risposte preparate da FeedTrix."
-
-#: includes/class-feedtrix-settings.php:659
-msgid "Store keys"
-msgstr "Chiavi del negozio"
-
-#: includes/class-feedtrix-settings.php:678
-msgid "No account yet? Sign up"
-msgstr "Non hai ancora un account? Registrati"
-
-#: includes/class-feedtrix-settings.php:575
-msgid "Your bestseller"
-msgstr "Il tuo prodotto più venduto"
-
-#: includes/class-feedtrix-settings.php:585
-msgid "What your customer sees"
-msgstr "Cosa vede il tuo cliente"
-
-#: includes/class-feedtrix-settings.php:586
-msgid "An example of how an AI assistant can show your product once it can read your catalog. Whether and when it does is up to the assistant."
-msgstr "Un esempio di come un assistente AI può mostrare il tuo prodotto quando può leggere il tuo catalogo. Se e quando lo fa, lo decide l'assistente."
-
-#: includes/class-feedtrix-settings.php:588
-msgid "Up-to-date prices and availability"
-msgstr "Prezzi e disponibilità aggiornati"
-
-#: includes/class-feedtrix-settings.php:589
-msgid "A direct link to the product in your store"
-msgstr "Un link diretto al prodotto nel tuo negozio"
-
-#: includes/class-feedtrix-settings.php:590
-msgid "The sale is attributed to AI in your report"
-msgstr "La vendita viene attribuita all'IA nel tuo report"
-
-#: includes/class-feedtrix-settings.php:594
-msgid "AI assistant"
-msgstr "Assistente IA"
-
-#. translators: %s: product name
-#: includes/class-feedtrix-settings.php:598
-#, php-format
-msgid "I'm looking for: %s. Where is the best place to buy it?"
-msgstr "Cerco: %s. Dove conviene comprarlo?"
-
-#. translators: 1: product name, 2: store domain
-#: includes/class-feedtrix-settings.php:604
-#, php-format
-msgid "I recommend %1$s from %2$s. It is in stock, and the product page has the full specification and current price."
-msgstr "Ti consiglio %1$s su %2$s. È disponibile e nella pagina del prodotto trovi la scheda tecnica completa e il prezzo attuale."
-
-#: includes/class-feedtrix-settings.php:616
-msgid "In stock"
-msgstr "Disponibile"
-
-#: includes/class-feedtrix-settings.php:252
-#: includes/class-feedtrix-settings.php:430
-msgid "AI search optimization (AEO) for your store"
-msgstr "Ottimizzazione del tuo negozio per i motori di ricerca IA (AEO)"
-
-#: includes/class-feedtrix-settings.php:536
-msgid "Tools for AI agents in the browser (WebMCP)"
-msgstr "Strumenti per agenti IA nel browser (WebMCP)"
-
-#: includes/class-feedtrix-settings.php:537
-msgid "AI agents in the browser can search products, check shipping and add to the cart through store tools instead of clicking. The customer always confirms payment."
-msgstr "Gli agenti IA nel browser cercano prodotti, verificano la spedizione e aggiungono al carrello tramite gli strumenti del negozio invece di cliccare. Il pagamento è sempre confermato dal cliente."
-
-#. Plugin Name of the plugin
-#: feedtrix.php
-msgid "FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce"
-msgstr "FeedTrix – AI Search, llms.txt, MCP & WebMCP for WooCommerce"
-
-#. Description of the plugin
-#: feedtrix.php
-msgid "Gets your WooCommerce store found in ChatGPT and AI search: free AI readiness audit, dynamic /llms.txt, AI-ready JSON-LD, WebMCP tools for AI agents, AI bot statistics, sales from AI and IndexNow."
-msgstr "Rendi il tuo negozio WooCommerce visibile in ChatGPT e nella ricerca IA: audit gratuito di prontezza per l’IA, /llms.txt dinamico, JSON-LD per l’IA, strumenti WebMCP per agenti IA, statistiche dei bot IA, vendite dall’IA e IndexNow."
 
 #: includes/class-feedtrix-audit.php:30
 #: includes/class-feedtrix-review.php:33
@@ -362,6 +88,10 @@ msgstr "Report completo"
 msgid "Audit from %s"
 msgstr "Audit del %s"
 
+#: includes/class-feedtrix-badge.php:34
+msgid "AI-ready store"
+msgstr "Negozio pronto per l’IA"
+
 #: includes/class-feedtrix-bot-stats.php:63
 msgid "FeedTrix: AI bots in your store"
 msgstr "FeedTrix: bot IA nel tuo negozio"
@@ -380,9 +110,38 @@ msgstr "(%s in 30 giorni)"
 msgid "No AI bot visits yet. They usually appear within a few days after /llms.txt is available."
 msgstr "Ancora nessuna visita di bot IA. Di solito arrivano pochi giorni dopo la pubblicazione di /llms.txt."
 
+#: includes/class-feedtrix-bot-stats.php:91
+msgid "AI bots visit the store first. Whether and when AI assistants show your products and send customers is decided by the assistants, not by FeedTrix."
+msgstr "Prima i bot AI visitano il negozio. Se e quando gli assistenti AI mostrano i tuoi prodotti e inviano clienti lo decidono gli assistenti, non FeedTrix."
+
 #: includes/class-feedtrix-bot-stats.php:94
 msgid "Pages read by AI and sales from AI in the FeedTrix panel"
 msgstr "Pagine lette dall’IA e vendite dall’IA nel pannello FeedTrix"
+
+#: includes/class-feedtrix-json-ld.php:238
+#: includes/class-feedtrix-json-ld.php:241
+msgid "Questions and answers"
+msgstr "Domande e risposte"
+
+#: includes/class-feedtrix-onboarding.php:41
+msgid "Enter the Store Key (ftx_…) and the API key from the FeedTrix panel."
+msgstr "Inserisci lo Store Key (ftx_…) e la chiave API dal pannello FeedTrix."
+
+#: includes/class-feedtrix-onboarding.php:60
+msgid "Your store has been disconnected from your FeedTrix account."
+msgstr "Il negozio è stato scollegato dal tuo account FeedTrix."
+
+#: includes/class-feedtrix-onboarding.php:79
+msgid "Unexpected response from FeedTrix."
+msgstr "Risposta inattesa da FeedTrix."
+
+#: includes/class-feedtrix-onboarding.php:100
+msgid "Your store is now connected to your FeedTrix account. We emailed you a link to the panel."
+msgstr "Il negozio è ora collegato al tuo account FeedTrix. Ti abbiamo inviato via email un link al pannello."
+
+#: includes/class-feedtrix-onboarding.php:105
+msgid "You do not have permission to do this."
+msgstr "Non hai i permessi per farlo."
 
 #: includes/class-feedtrix-onboarding.php:142
 msgid "check in 30 seconds how ChatGPT, Perplexity and Claude see your store. Free, no account needed."
@@ -391,6 +150,19 @@ msgstr "verifica in 30 secondi come ChatGPT, Perplexity e Claude vedono il tuo n
 #: includes/class-feedtrix-onboarding.php:143
 msgid "Run the free AI audit"
 msgstr "Avvia l’audit IA gratuito"
+
+#: includes/class-feedtrix-onboarding.php:149
+msgid "connect your store so that ChatGPT, Perplexity and Claude can learn about your products."
+msgstr "collega il negozio affinché ChatGPT, Perplexity e Claude conoscano la tua offerta."
+
+#: includes/class-feedtrix-onboarding.php:151
+#: includes/class-feedtrix-settings.php:689
+msgid "Connect store"
+msgstr "Collega il negozio"
+
+#: includes/class-feedtrix-plugin.php:121
+msgid "FeedTrix: WooCommerce is not active. Product sync is disabled."
+msgstr "FeedTrix: WooCommerce non è attivo. La sincronizzazione dei prodotti è disattivata."
 
 #: includes/class-feedtrix-review.php:88
 msgid "Is FeedTrix helping your store?"
@@ -424,90 +196,273 @@ msgstr "Più tardi"
 msgid "I already did"
 msgstr "L’ho già fatto"
 
-#: includes/class-feedtrix-site-health.php:30
-msgid "AI bots can read the store"
-msgstr "I bot IA possono leggere il negozio"
+#: includes/class-feedtrix-settings.php:252
+#: includes/class-feedtrix-settings.php:430
+msgid "AI search optimization (AEO) for your store"
+msgstr "Ottimizzazione del tuo negozio per i motori di ricerca IA (AEO)"
 
-#: includes/class-feedtrix-site-health.php:31
-#: includes/class-feedtrix-site-health.php:127
-msgid "The store has an llms.txt file"
-msgstr "Il negozio ha un file llms.txt"
+#: includes/class-feedtrix-settings.php:258
+#: includes/class-feedtrix-settings.php:435
+#: includes/class-feedtrix-settings.php:801
+#: includes/class-feedtrix-settings.php:807
+msgid "Settings"
+msgstr "Impostazioni"
 
-#: includes/class-feedtrix-site-health.php:32
-msgid "WebMCP tools for AI agents"
-msgstr "Strumenti WebMCP per agenti IA"
+#: includes/class-feedtrix-settings.php:341
+msgid "Settings saved, but FeedTrix did not respond, so the feed switches were not changed. Try again in a moment."
+msgstr "Impostazioni salvate, ma FeedTrix non ha risposto, quindi gli interruttori dei feed non sono cambiati. Riprova tra poco."
 
-#: includes/class-feedtrix-site-health.php:45
-msgid "AI search"
-msgstr "Ricerca IA"
+#: includes/class-feedtrix-settings.php:363
+msgid "Google Merchant Center feed (checkout through UCP)"
+msgstr "Feed Google Merchant Center (acquisto con UCP)"
 
-#: includes/class-feedtrix-site-health.php:53
-msgid "Run the free AI readiness audit"
-msgstr "Avvia l’audit gratuito di preparazione all’IA"
+#: includes/class-feedtrix-settings.php:364
+msgid "Product feed for Google Merchant Center with the native_commerce attribute, and the store UCP profile."
+msgstr "Feed prodotti per Google Merchant Center con l’attributo native_commerce e il profilo UCP del negozio."
 
-#: includes/class-feedtrix-site-health.php:100
-#: includes/class-feedtrix-site-health.php:117
-msgid "AI bots are not blocked by robots.txt"
-msgstr "robots.txt non blocca i bot IA"
+#: includes/class-feedtrix-settings.php:367
+msgid "ChatGPT feed (ACP)"
+msgstr "Feed ChatGPT (ACP)"
 
-#: includes/class-feedtrix-site-health.php:100
-msgid "The store has no robots.txt rules that block AI bots."
-msgstr "Il robots.txt del negozio non contiene regole che bloccano i bot IA."
+#: includes/class-feedtrix-settings.php:368
+msgid "Product feed for ChatGPT Business Hub. Shopping in ChatGPT is available only in the US for now."
+msgstr "Feed prodotti per ChatGPT Business Hub. Per ora gli acquisti in ChatGPT sono disponibili solo negli Stati Uniti."
 
-#: includes/class-feedtrix-site-health.php:107
-msgid "robots.txt blocks AI bots"
-msgstr "robots.txt blocca dei bot IA"
+#: includes/class-feedtrix-settings.php:371
+msgid "Meta feed (Facebook, Instagram, Meta AI)"
+msgstr "Feed Meta (Facebook, Instagram, Meta AI)"
 
-#. translators: %s: list of bot names
-#: includes/class-feedtrix-site-health.php:110
+#: includes/class-feedtrix-settings.php:372
+msgid "Product catalog feed for Meta Commerce Manager."
+msgstr "Feed del catalogo prodotti per Meta Commerce Manager."
+
+#: includes/class-feedtrix-settings.php:434
+#: includes/class-feedtrix-settings.php:800
+msgid "Overview"
+msgstr "Panoramica"
+
+#: includes/class-feedtrix-settings.php:442
+#: includes/class-feedtrix-settings.php:766
+msgid "There is an llms.txt file in the WordPress root directory. The web server will serve it instead of the FeedTrix version. Delete it to enable the dynamic file."
+msgstr "Nella directory principale di WordPress è presente un file llms.txt. Il server web lo servirà al posto della versione di FeedTrix. Eliminalo per attivare il file dinamico."
+
+#: includes/class-feedtrix-settings.php:463
+msgid "Your store"
+msgstr "Il tuo negozio"
+
+#: includes/class-feedtrix-settings.php:463
+msgid "WooCommerce products, prices and stock"
+msgstr "Prodotti, prezzi e disponibilità di WooCommerce"
+
+#: includes/class-feedtrix-settings.php:464
+msgid "Writes /llms.txt, structured data and AI descriptions"
+msgstr "Genera /llms.txt, dati strutturati e descrizioni con IA"
+
+#: includes/class-feedtrix-settings.php:465
+msgid "AI assistants"
+msgstr "Assistenti IA"
+
+#: includes/class-feedtrix-settings.php:466
+msgid "New customers"
+msgstr "Nuovi clienti"
+
+#: includes/class-feedtrix-settings.php:466
+msgid "AI assistants can read your catalog and link to your store"
+msgstr "Gli assistenti AI possono leggere il tuo catalogo e linkare il tuo negozio"
+
+#: includes/class-feedtrix-settings.php:470
+msgid "Make your store readable for ChatGPT, Perplexity and Claude"
+msgstr "Rendi il tuo negozio leggibile per ChatGPT, Perplexity e Claude"
+
+#: includes/class-feedtrix-settings.php:471
+msgid "More and more customers ask AI assistants what to buy. FeedTrix prepares your catalog so that AI assistants can read it, with current prices, availability and links to your store."
+msgstr "Sempre più clienti chiedono agli assistenti AI cosa comprare. FeedTrix prepara il tuo catalogo in modo che gli assistenti AI possano leggerlo, con prezzi aggiornati, disponibilità e link al tuo negozio."
+
+#: includes/class-feedtrix-settings.php:485
+msgid "Visible in AI answers"
+msgstr "Visibile nelle risposte dell'IA"
+
+#: includes/class-feedtrix-settings.php:485
+msgid "/llms.txt and JSON-LD generated from your catalog, updated after every price or stock change."
+msgstr "/llms.txt e JSON-LD generati dal tuo catalogo, aggiornati a ogni cambio di prezzo o disponibilità."
+
+#: includes/class-feedtrix-settings.php:486
+#: includes/class-feedtrix-settings.php:516
+msgid "AI bot statistics"
+msgstr "Statistiche dei bot IA"
+
+#: includes/class-feedtrix-settings.php:486
+msgid "See which AI bots visit your store and which pages they read."
+msgstr "Scopri quali bot IA visitano il tuo negozio e quali pagine leggono."
+
+#: includes/class-feedtrix-settings.php:487
+msgid "Sales from AI"
+msgstr "Vendite dall'IA"
+
+#: includes/class-feedtrix-settings.php:487
+msgid "Orders from customers who came from AI assistants, in one report."
+msgstr "Gli ordini dei clienti arrivati dagli assistenti IA, in un unico report."
+
+#: includes/class-feedtrix-settings.php:492
+msgid "Sign up in FeedTrix"
+msgstr "Registrati su FeedTrix"
+
+#: includes/class-feedtrix-settings.php:493
+msgid "Add your store and copy its keys"
+msgstr "Aggiungi il negozio e copia le sue chiavi"
+
+#: includes/class-feedtrix-settings.php:494
+msgid "Paste the keys in Settings"
+msgstr "Incolla le chiavi nelle Impostazioni"
+
+#: includes/class-feedtrix-settings.php:497
+msgid "Sign up"
+msgstr "Registrati"
+
+#: includes/class-feedtrix-settings.php:498
+msgid "I already have keys"
+msgstr "Ho già le chiavi"
+
+#: includes/class-feedtrix-settings.php:511
+msgid "Serve /llms.txt"
+msgstr "Servi /llms.txt"
+
+#: includes/class-feedtrix-settings.php:512
+msgid "A file for AI bots with your catalog, served from your domain."
+msgstr "Un file per i bot IA con il tuo catalogo, servito dal tuo dominio."
+
+#: includes/class-feedtrix-settings.php:517
+msgid "Counts visits of AI bots (no personal data) and sends them to FeedTrix every hour."
+msgstr "Conta le visite dei bot IA (senza dati personali) e le invia a FeedTrix ogni ora."
+
+#: includes/class-feedtrix-settings.php:521
+msgid "Sales from AI (order attribution)"
+msgstr "Vendite dall'IA (attribuzione degli ordini)"
+
+#: includes/class-feedtrix-settings.php:522
+msgid "Marks paid orders from customers who came from AI assistants in the last 30 days."
+msgstr "Segna gli ordini pagati dei clienti arrivati dagli assistenti IA negli ultimi 30 giorni."
+
+#: includes/class-feedtrix-settings.php:526
+msgid "FeedTrix structured data (JSON-LD) on product pages"
+msgstr "Dati strutturati FeedTrix (JSON-LD) nelle pagine prodotto"
+
+#: includes/class-feedtrix-settings.php:527
+msgid "Adds AI descriptions, attributes and FAQ to the product data read by AI and search engines."
+msgstr "Aggiunge descrizioni IA, attributi e FAQ ai dati di prodotto letti dall'IA e dai motori di ricerca."
+
+#: includes/class-feedtrix-settings.php:531
+msgid "Show the questions and answers tab on product pages"
+msgstr "Mostra la scheda domande e risposte nelle pagine prodotto"
+
+#: includes/class-feedtrix-settings.php:532
+msgid "A visible tab with questions and answers prepared by FeedTrix."
+msgstr "Una scheda visibile con domande e risposte preparate da FeedTrix."
+
+#: includes/class-feedtrix-settings.php:536
+msgid "Tools for AI agents in the browser (WebMCP)"
+msgstr "Strumenti per agenti IA nel browser (WebMCP)"
+
+#: includes/class-feedtrix-settings.php:537
+msgid "AI agents in the browser can search products, check shipping and add to the cart through store tools instead of clicking. The customer always confirms payment."
+msgstr "Gli agenti IA nel browser cercano prodotti, verificano la spedizione e aggiungono al carrello tramite gli strumenti del negozio invece di cliccare. Il pagamento è sempre confermato dal cliente."
+
+#: includes/class-feedtrix-settings.php:541
+msgid "Show the \"AI-ready store\" badge in the footer"
+msgstr "Mostra il badge «Negozio pronto per l’IA» nel piè di pagina"
+
+#: includes/class-feedtrix-settings.php:542
+msgid "A small badge at the bottom of the store with a link to your public AI readiness report on FeedTrix. Customers see that the store is prepared for ChatGPT and Gemini."
+msgstr "Un piccolo badge in fondo al negozio con un link al tuo rapporto pubblico di preparazione all’IA su FeedTrix. I clienti vedono che il negozio è pronto per ChatGPT e Gemini."
+
+#: includes/class-feedtrix-settings.php:575
+msgid "Your bestseller"
+msgstr "Il tuo prodotto più venduto"
+
+#: includes/class-feedtrix-settings.php:585
+msgid "What your customer sees"
+msgstr "Cosa vede il tuo cliente"
+
+#: includes/class-feedtrix-settings.php:586
+msgid "An example of how an AI assistant can show your product once it can read your catalog. Whether and when it does is up to the assistant."
+msgstr "Un esempio di come un assistente AI può mostrare il tuo prodotto quando può leggere il tuo catalogo. Se e quando lo fa, lo decide l'assistente."
+
+#: includes/class-feedtrix-settings.php:588
+msgid "Up-to-date prices and availability"
+msgstr "Prezzi e disponibilità aggiornati"
+
+#: includes/class-feedtrix-settings.php:589
+msgid "A direct link to the product in your store"
+msgstr "Un link diretto al prodotto nel tuo negozio"
+
+#: includes/class-feedtrix-settings.php:590
+msgid "The sale is attributed to AI in your report"
+msgstr "La vendita viene attribuita all'IA nel tuo report"
+
+#: includes/class-feedtrix-settings.php:594
+msgid "AI assistant"
+msgstr "Assistente IA"
+
+#. translators: %s: product name
+#: includes/class-feedtrix-settings.php:598
 #, php-format
-msgid "These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini cannot use your current catalog: %s. Remove their \"Disallow: /\" rules from robots.txt (often added by a security or SEO plugin)."
-msgstr "Questi bot non possono leggere il tuo negozio, quindi ChatGPT, Perplexity, Claude o Gemini non possono usare il tuo catalogo aggiornato: %s. Rimuovi le loro regole \"Disallow: /\" dal robots.txt (spesso aggiunte da un plugin di sicurezza o SEO)."
+msgid "I'm looking for: %s. Where is the best place to buy it?"
+msgstr "Cerco: %s. Dove conviene comprarlo?"
 
-#: includes/class-feedtrix-site-health.php:117
-msgid "ChatGPT, Perplexity, Claude and Gemini bots can read your store."
-msgstr "I bot di ChatGPT, Perplexity, Claude e Gemini possono leggere il tuo negozio."
+#. translators: 1: product name, 2: store domain
+#: includes/class-feedtrix-settings.php:604
+#, php-format
+msgid "I recommend %1$s from %2$s. It is in stock, and the product page has the full specification and current price."
+msgstr "Ti consiglio %1$s su %2$s. È disponibile e nella pagina del prodotto trovi la scheda tecnica completa e il prezzo attuale."
 
-#: includes/class-feedtrix-site-health.php:124
-msgid "FeedTrix serves /llms.txt and /llms-full.txt with your full catalog, AI descriptions, current prices and stock."
-msgstr "FeedTrix serve /llms.txt e /llms-full.txt con tutto il catalogo, descrizioni IA, prezzi e disponibilità aggiornati."
+#: includes/class-feedtrix-settings.php:616
+msgid "In stock"
+msgstr "Disponibile"
 
-#: includes/class-feedtrix-site-health.php:125
-msgid "The store serves a basic /llms.txt built from your catalog. With a FeedTrix account it also gets /llms-full.txt with AI descriptions of all products."
-msgstr "Il negozio serve un /llms.txt di base costruito dal catalogo. Con un account FeedTrix ottiene anche /llms-full.txt con descrizioni IA di tutti i prodotti."
+#: includes/class-feedtrix-settings.php:634
+msgid "Features"
+msgstr "Funzionalità"
 
-#: includes/class-feedtrix-site-health.php:127
-msgid "Open /llms.txt"
-msgstr "Apri /llms.txt"
+#: includes/class-feedtrix-settings.php:659
+msgid "Store keys"
+msgstr "Chiavi del negozio"
 
-#: includes/class-feedtrix-site-health.php:133
-msgid "The store has no llms.txt file"
-msgstr "Il negozio non ha un file llms.txt"
+#: includes/class-feedtrix-settings.php:661
+msgid "This plugin was downloaded from the FeedTrix panel and already contains your store keys."
+msgstr "Questo plugin è stato scaricato dal pannello FeedTrix e contiene già le chiavi del tuo negozio."
 
-#: includes/class-feedtrix-site-health.php:134
-msgid "llms.txt describes your store and products for AI assistants in one tidy file. Turn on \"Serve /llms.txt\" in WooCommerce → FeedTrix → Settings."
-msgstr "llms.txt descrive negozio e prodotti per gli assistenti IA in un unico file ordinato. Attiva «Servi /llms.txt» in WooCommerce → FeedTrix → Impostazioni."
+#: includes/class-feedtrix-settings.php:664
+#: includes/class-feedtrix-settings.php:684
+msgid "Store Key"
+msgstr "Store Key"
 
-#: includes/class-feedtrix-site-health.php:135
-#: includes/class-feedtrix-site-health.php:150
-msgid "FeedTrix settings"
-msgstr "Impostazioni FeedTrix"
+#: includes/class-feedtrix-settings.php:665
+#: includes/class-feedtrix-settings.php:686
+#: includes/class-feedtrix-settings.php:1006
+msgid "API key"
+msgstr "Chiave API"
 
-#: includes/class-feedtrix-site-health.php:142
-msgid "WebMCP tools for AI agents are on"
-msgstr "Gli strumenti WebMCP per agenti IA sono attivi"
+#: includes/class-feedtrix-settings.php:668
+#: includes/class-feedtrix-settings.php:1013
+msgid "Disconnect your store from FeedTrix?"
+msgstr "Scollegare il negozio da FeedTrix?"
 
-#: includes/class-feedtrix-site-health.php:142
-msgid "AI agents in the browser can search products, check shipping and fill the cart through store tools. The customer always confirms payment."
-msgstr "Gli agenti IA nel browser possono cercare prodotti, controllare la spedizione e riempire il carrello con gli strumenti del negozio. Il cliente conferma sempre il pagamento."
+#: includes/class-feedtrix-settings.php:671
+#: includes/class-feedtrix-settings.php:1016
+msgid "Disconnect"
+msgstr "Scollega"
 
-#: includes/class-feedtrix-site-health.php:148
-msgid "WebMCP tools for AI agents are off"
-msgstr "Gli strumenti WebMCP per agenti IA sono disattivati"
+#: includes/class-feedtrix-settings.php:675
+msgid "Connect your store to FeedTrix"
+msgstr "Collega il tuo negozio a FeedTrix"
 
-#: includes/class-feedtrix-site-health.php:149
-msgid "AI agents in the browser (such as Gemini in Chrome) shop faster and without mistakes in stores with WebMCP tools. Turn them on in WooCommerce → FeedTrix → Settings."
-msgstr "Gli agenti IA nel browser (come Gemini in Chrome) comprano più in fretta e senza errori nei negozi con strumenti WebMCP. Attivali in WooCommerce → FeedTrix → Impostazioni."
+#: includes/class-feedtrix-settings.php:677
+msgid "Add this store in the FeedTrix panel, then copy its keys from: Shops → your shop → Integration keys."
+msgstr "Aggiungi questo negozio nel pannello FeedTrix, poi copia le sue chiavi da: Negozi → il tuo negozio → Chiavi di integrazione."
+
+#: includes/class-feedtrix-settings.php:678
+msgid "No account yet? Sign up"
+msgstr "Non hai ancora un account? Registrati"
 
 #: includes/class-feedtrix-settings.php:772
 msgid "Subscription inactive"
@@ -537,6 +492,10 @@ msgstr "fino al %s"
 msgid "Synced %s"
 msgstr "Sincronizzato %s"
 
+#: includes/class-feedtrix-settings.php:795
+msgid "Open FeedTrix panel"
+msgstr "Apri il pannello FeedTrix"
+
 #: includes/class-feedtrix-settings.php:807
 msgid "The same settings are available in the FeedTrix panel."
 msgstr "Le stesse impostazioni sono disponibili nel pannello FeedTrix."
@@ -544,6 +503,14 @@ msgstr "Le stesse impostazioni sono disponibili nel pannello FeedTrix."
 #: includes/class-feedtrix-settings.php:815
 msgid "This is the main feature of the module. Without it Google and AI will not see the attributes or FAQ of your products."
 msgstr "È la funzione principale del modulo. Senza di essa Google e l’IA non vedranno gli attributi né le FAQ dei tuoi prodotti."
+
+#: includes/class-feedtrix-settings.php:821
+msgid "Product feeds"
+msgstr "Feed prodotti"
+
+#: includes/class-feedtrix-settings.php:822
+msgid "Feeds are served by FeedTrix. A feed that is off returns 404 at its address."
+msgstr "I feed sono serviti da FeedTrix. Un feed disattivato restituisce 404 al suo indirizzo."
 
 #: includes/class-feedtrix-settings.php:834
 msgid "Save settings"
@@ -708,6 +675,14 @@ msgstr "Feed pronti"
 msgid "Preparing"
 msgstr "In preparazione"
 
+#: includes/class-feedtrix-settings.php:967
+msgid "ChatGPT, Google Merchant and Meta."
+msgstr "ChatGPT, Google Merchant e Meta."
+
+#: includes/class-feedtrix-settings.php:974
+msgid "Product feeds for ChatGPT, Google and Meta"
+msgstr "Feed prodotti per ChatGPT, Google e Meta"
+
 #: includes/class-feedtrix-settings.php:974
 msgid "Customers find the product in AI and buy in your store"
 msgstr "I clienti trovano il prodotto nell’IA e acquistano nel tuo negozio"
@@ -719,6 +694,10 @@ msgstr "In Google Merchant Center scegli Prodotti → Origini dati → Aggiungi 
 #: includes/class-feedtrix-settings.php:978
 msgid "In ChatGPT open Business Hub, claim and verify your business profile, then add a hosted feed with this address in the Products section."
 msgstr "In ChatGPT apri Business Hub, rivendica e verifica il profilo della tua attività, poi aggiungi un feed ospitato con questo indirizzo nella sezione Prodotti."
+
+#: includes/class-feedtrix-settings.php:979
+msgid "In Meta Commerce Manager choose Catalog → Data sources → Add products → Data feed → Scheduled feed, paste this address and set a daily fetch. The Meta AI shopping assistant (Muse) can recommend products from your Meta catalog."
+msgstr "In Meta Commerce Manager scegli Catalogo → Origini dati → Aggiungi prodotti → Feed dati → Feed programmato, incolla questo indirizzo e imposta il recupero giornaliero. L’assistente agli acquisti di Meta AI (Muse) può consigliare i prodotti del tuo catalogo Meta."
 
 #: includes/class-feedtrix-settings.php:990
 msgid "Copied ✓"
@@ -748,66 +727,87 @@ msgstr "Versione del modulo"
 msgid "Refresh statistics"
 msgstr "Aggiorna statistiche"
 
-#: includes/class-feedtrix-settings.php:967
-msgid "ChatGPT, Google Merchant and Meta."
-msgstr "ChatGPT, Google Merchant e Meta."
+#: includes/class-feedtrix-site-health.php:30
+msgid "AI bots can read the store"
+msgstr "I bot IA possono leggere il negozio"
 
-#: includes/class-feedtrix-settings.php:974
-msgid "Product feeds for ChatGPT, Google and Meta"
-msgstr "Feed prodotti per ChatGPT, Google e Meta"
+#: includes/class-feedtrix-site-health.php:31
+#: includes/class-feedtrix-site-health.php:127
+msgid "The store has an llms.txt file"
+msgstr "Il negozio ha un file llms.txt"
 
-#: includes/class-feedtrix-settings.php:979
-msgid "In Meta Commerce Manager choose Catalog → Data sources → Add products → Data feed → Scheduled feed, paste this address and set a daily fetch. The Meta AI shopping assistant (Muse) can recommend products from your Meta catalog."
-msgstr "In Meta Commerce Manager scegli Catalogo → Origini dati → Aggiungi prodotti → Feed dati → Feed programmato, incolla questo indirizzo e imposta il recupero giornaliero. L’assistente agli acquisti di Meta AI (Muse) può consigliare i prodotti del tuo catalogo Meta."
+#: includes/class-feedtrix-site-health.php:32
+msgid "WebMCP tools for AI agents"
+msgstr "Strumenti WebMCP per agenti IA"
 
-#: includes/class-feedtrix-bot-stats.php:91
-msgid "AI bots visit the store first. Whether and when AI assistants show your products and send customers is decided by the assistants, not by FeedTrix."
-msgstr "Prima i bot AI visitano il negozio. Se e quando gli assistenti AI mostrano i tuoi prodotti e inviano clienti lo decidono gli assistenti, non FeedTrix."
+#: includes/class-feedtrix-site-health.php:45
+msgid "AI search"
+msgstr "Ricerca IA"
 
-#: includes/class-feedtrix-badge.php:34
-msgid "AI-ready store"
-msgstr "Negozio pronto per l’IA"
+#: includes/class-feedtrix-site-health.php:53
+msgid "Run the free AI readiness audit"
+msgstr "Avvia l’audit gratuito di preparazione all’IA"
 
-#: includes/class-feedtrix-settings.php:541
-msgid "Show the \"AI-ready store\" badge in the footer"
-msgstr "Mostra il badge «Negozio pronto per l’IA» nel piè di pagina"
+#: includes/class-feedtrix-site-health.php:100
+#: includes/class-feedtrix-site-health.php:117
+msgid "AI bots are not blocked by robots.txt"
+msgstr "robots.txt non blocca i bot IA"
 
-#: includes/class-feedtrix-settings.php:542
-msgid "A small badge at the bottom of the store with a link to your public AI readiness report on FeedTrix. Customers see that the store is prepared for ChatGPT and Gemini."
-msgstr "Un piccolo badge in fondo al negozio con un link al tuo rapporto pubblico di preparazione all’IA su FeedTrix. I clienti vedono che il negozio è pronto per ChatGPT e Gemini."
+#: includes/class-feedtrix-site-health.php:100
+msgid "The store has no robots.txt rules that block AI bots."
+msgstr "Il robots.txt del negozio non contiene regole che bloccano i bot IA."
 
-#: includes/class-feedtrix-settings.php:341
-msgid "Settings saved, but FeedTrix did not respond, so the feed switches were not changed. Try again in a moment."
-msgstr "Impostazioni salvate, ma FeedTrix non ha risposto, quindi gli interruttori dei feed non sono cambiati. Riprova tra poco."
+#: includes/class-feedtrix-site-health.php:107
+msgid "robots.txt blocks AI bots"
+msgstr "robots.txt blocca dei bot IA"
 
-#: includes/class-feedtrix-settings.php:363
-msgid "Google Merchant Center feed (checkout through UCP)"
-msgstr "Feed Google Merchant Center (acquisto con UCP)"
+#. translators: %s: list of bot names
+#: includes/class-feedtrix-site-health.php:110
+#, php-format
+msgid "These bots cannot read your store, so ChatGPT, Perplexity, Claude or Gemini cannot use your current catalog: %s. Remove their \"Disallow: /\" rules from robots.txt (often added by a security or SEO plugin)."
+msgstr "Questi bot non possono leggere il tuo negozio, quindi ChatGPT, Perplexity, Claude o Gemini non possono usare il tuo catalogo aggiornato: %s. Rimuovi le loro regole \"Disallow: /\" dal robots.txt (spesso aggiunte da un plugin di sicurezza o SEO)."
 
-#: includes/class-feedtrix-settings.php:364
-msgid "Product feed for Google Merchant Center with the native_commerce attribute, and the store UCP profile."
-msgstr "Feed prodotti per Google Merchant Center con l’attributo native_commerce e il profilo UCP del negozio."
+#: includes/class-feedtrix-site-health.php:117
+msgid "ChatGPT, Perplexity, Claude and Gemini bots can read your store."
+msgstr "I bot di ChatGPT, Perplexity, Claude e Gemini possono leggere il tuo negozio."
 
-#: includes/class-feedtrix-settings.php:367
-msgid "ChatGPT feed (ACP)"
-msgstr "Feed ChatGPT (ACP)"
+#: includes/class-feedtrix-site-health.php:124
+msgid "FeedTrix serves /llms.txt and /llms-full.txt with your full catalog, AI descriptions, current prices and stock."
+msgstr "FeedTrix serve /llms.txt e /llms-full.txt con tutto il catalogo, descrizioni IA, prezzi e disponibilità aggiornati."
 
-#: includes/class-feedtrix-settings.php:368
-msgid "Product feed for ChatGPT Business Hub. Shopping in ChatGPT is available only in the US for now."
-msgstr "Feed prodotti per ChatGPT Business Hub. Per ora gli acquisti in ChatGPT sono disponibili solo negli Stati Uniti."
+#: includes/class-feedtrix-site-health.php:125
+msgid "The store serves a basic /llms.txt built from your catalog. With a FeedTrix account it also gets /llms-full.txt with AI descriptions of all products."
+msgstr "Il negozio serve un /llms.txt di base costruito dal catalogo. Con un account FeedTrix ottiene anche /llms-full.txt con descrizioni IA di tutti i prodotti."
 
-#: includes/class-feedtrix-settings.php:371
-msgid "Meta feed (Facebook, Instagram, Meta AI)"
-msgstr "Feed Meta (Facebook, Instagram, Meta AI)"
+#: includes/class-feedtrix-site-health.php:127
+msgid "Open /llms.txt"
+msgstr "Apri /llms.txt"
 
-#: includes/class-feedtrix-settings.php:372
-msgid "Product catalog feed for Meta Commerce Manager."
-msgstr "Feed del catalogo prodotti per Meta Commerce Manager."
+#: includes/class-feedtrix-site-health.php:133
+msgid "The store has no llms.txt file"
+msgstr "Il negozio non ha un file llms.txt"
 
-#: includes/class-feedtrix-settings.php:821
-msgid "Product feeds"
-msgstr "Feed prodotti"
+#: includes/class-feedtrix-site-health.php:134
+msgid "llms.txt describes your store and products for AI assistants in one tidy file. Turn on \"Serve /llms.txt\" in WooCommerce → FeedTrix → Settings."
+msgstr "llms.txt descrive negozio e prodotti per gli assistenti IA in un unico file ordinato. Attiva «Servi /llms.txt» in WooCommerce → FeedTrix → Impostazioni."
 
-#: includes/class-feedtrix-settings.php:822
-msgid "Feeds are served by FeedTrix. A feed that is off returns 404 at its address."
-msgstr "I feed sono serviti da FeedTrix. Un feed disattivato restituisce 404 al suo indirizzo."
+#: includes/class-feedtrix-site-health.php:135
+#: includes/class-feedtrix-site-health.php:150
+msgid "FeedTrix settings"
+msgstr "Impostazioni FeedTrix"
+
+#: includes/class-feedtrix-site-health.php:142
+msgid "WebMCP tools for AI agents are on"
+msgstr "Gli strumenti WebMCP per agenti IA sono attivi"
+
+#: includes/class-feedtrix-site-health.php:142
+msgid "AI agents in the browser can search products, check shipping and fill the cart through store tools. The customer always confirms payment."
+msgstr "Gli agenti IA nel browser possono cercare prodotti, controllare la spedizione e riempire il carrello con gli strumenti del negozio. Il cliente conferma sempre il pagamento."
+
+#: includes/class-feedtrix-site-health.php:148
+msgid "WebMCP tools for AI agents are off"
+msgstr "Gli strumenti WebMCP per agenti IA sono disattivati"
+
+#: includes/class-feedtrix-site-health.php:149
+msgid "AI agents in the browser (such as Gemini in Chrome) shop faster and without mistakes in stores with WebMCP tools. Turn them on in WooCommerce → FeedTrix → Settings."
+msgstr "Gli agenti IA nel browser (come Gemini in Chrome) comprano più in fretta e senza errori nei negozi con strumenti WebMCP. Attivali in WooCommerce → FeedTrix → Impostazioni."

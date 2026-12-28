@@ -1,14 +1,15 @@
 /**
- * FeedTrix WebMCP: store tools for AI agents in the browser (navigator.modelContext).
+ * FeedTrix WebMCP: store tools for AI agents in the browser (window.toolManager, earlier document.modelContext).
  * Calls the public WooCommerce Store API in the customer's own session. Without WebMCP support it does nothing.
  * The agent never pays: go_to_checkout only opens the checkout page, the customer confirms the order.
  */
 (function () {
 	'use strict';
+	var tm = window.toolManager && typeof window.toolManager.registerTool === 'function' ? window.toolManager : null;
 	// document.modelContext (Chrome 150+); navigator.modelContext in early origin-trial builds
 	var mc = document.modelContext || navigator.modelContext;
 	var cfg = window.feedtrixWebMcp;
-	if (!mc || !cfg || typeof mc.registerTool !== 'function') {
+	if (!cfg || (!tm && (!mc || typeof mc.registerTool !== 'function'))) {
 		return;
 	}
 	var nonce = cfg.nonce;
@@ -110,23 +111,37 @@
 		return cart(data);
 	}
 
-	// tool output is text for the model (JSON, max ~1.5K recommended by Chrome)
-	function result(data) {
-		return JSON.stringify(data);
-	}
-
 	function tool(name, description, schema, run, readOnly) {
 		return {
 			name: name,
 			description: description,
 			inputSchema: schema,
-			annotations: { readOnlyHint: !!readOnly },
+			readOnly: !!readOnly,
 			execute: function (args) {
 				return Promise.resolve()
 					.then(function () { return run(args || {}); })
-					.then(result, function (e) { return result({ error: String(e && e.message ? e.message : e) }); });
+					.catch(function (e) { return { error: String(e && e.message ? e.message : e) }; });
 			}
 		};
+	}
+
+	// The draft of 14 December 2026 moved registration to window.toolManager: the description and schemas go to
+	// naturalLanguageProperties, the result is an object (not text) and annotations name the effect of the tool.
+	// Browsers with the earlier version (Opera, Chrome and Edge trials) use modelContext. Only one is used, never both.
+	function register(t) {
+		if (!tm) {
+			return mc.registerTool({ name: t.name, description: t.description, inputSchema: t.inputSchema, annotations: { readOnlyHint: t.readOnly }, execute: function (args) { return t.execute(args).then(JSON.stringify); } });
+		}
+		return tm.registerTool({
+			name: t.name,
+			naturalLanguageProperties: {
+				description: t.description,
+				inputSchema: t.inputSchema,
+				outputSchema: { type: 'object' },
+				annotations: { effectHint: t.readOnly ? 'none' : 'modifies' }
+			},
+			execute: t.execute
+		});
 	}
 
 	var store = cfg.store ? ' in the store "' + cfg.store + '"' : '';
@@ -252,7 +267,7 @@
 	// one tool at a time: a name already registered (e.g. by another script) throws, the rest still register
 	tools.forEach(function (t) {
 		try {
-			Promise.resolve(mc.registerTool(t)).catch(function () {});
+			Promise.resolve(register(t)).catch(function () {});
 		} catch (e) { /* name taken or API changed */ }
 	});
 })();
